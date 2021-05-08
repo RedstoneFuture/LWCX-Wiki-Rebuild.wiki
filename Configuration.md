@@ -2,7 +2,7 @@ Here you can find the configuration for the many different files in the LWC fold
 
 - [Custom Locales](#custom-locales)
 - [core.yml](#coreyml)
-- [doors.yml](#economyyml)
+- [doors.yml](#doorsyml)
 - [economy.yml](#economyyml)
 - [limitsv2.yml](#limitsv2yml)
 - [magnet.yml](#magnetyml)
