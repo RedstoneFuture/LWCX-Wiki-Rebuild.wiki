@@ -89,3 +89,23 @@ You can add more than one user and/or group per command.
 - `/cprivate Hidendra g:moderator` - creates a private protection for yourself, the player "_Hidendra_", and the group "_moderator_"
 - `/lwc -c private @pop4959` - creates a private protection for yourself, and the player "_pop4959_", who may also modify the protection
 - `/cmodify g:vip Lola123 -Nick123` - modified an exist protection: add the group "_vip_" and the user "_Lola123_" to the whitelist and remove the already defined player "_Nick123_" from the whitelist too.
+
+# ADMIN Commands
+- **`/lwc admin view`** - View a protected inventory as if you were standing beside it using the protection's id
+- **`/lwc admin find`** - View all protections created by a player
+- **`/lwc admin forceowner`** - Change the owner of a protection
+- **`/lwc admin forceownerall`** - Change the owner of all of a player's protections
+- **`/lwc admin remove`** - Remove a protection by using its id
+- **`/lwc admin purge`** - Remove all protections by a player
+- **`/lwc admin cleanup`** - Attempt to cleanup the database
+- **`/lwc admin version`** - View the loaded LWC version and the latest available
+- **`/lwc admin update`** - Update to the latest version of LWC
+- **`/lwc admin report`** - View the LWC performance report
+- **`/lwc admin convert`** - Convert another plugin's database to LWC
+- **`/lwc admin clear`** - Either removes all protections or all permissions from the protections
+<br />
+
+# HISTORY
+
+- **`/lwc history <player name>`** - Search the history
+- **`/lwc details <history id>`** - Display details from "History ID" obtained from `/lwc history`
