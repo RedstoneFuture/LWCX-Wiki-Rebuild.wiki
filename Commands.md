@@ -6,14 +6,6 @@
 
 **Desc:** Punch a protection to view information on it. For some block details you need access to the block.
 
-# REMOVE
-
-**Command:** `/lwc -remove protection`
-
-**Alias:** `/lwc -r protection`, `/unlock`, `/cremove`
-
-**Desc:** Removes protection from a block no matter the type of protection there had.
-
 # CREATE a protection
 
 With the **/core.yml** you can add custom blocks to enable the manual block protection via commands. Additionally, it's possible to activate the "**autoRegister**" to protect the blocks with placing.
@@ -89,6 +81,14 @@ You can add more than one user and/or group per command.
 - `/cprivate Hidendra g:moderator` - creates a private protection for yourself, the player "_Hidendra_", and the group "_moderator_"
 - `/lwc -c private @pop4959` - creates a private protection for yourself, and the player "_pop4959_", who may also modify the protection
 - `/cmodify g:vip Lola123 -Nick123` - modified an exist protection: add the group "_vip_" and the user "_Lola123_" to the whitelist and remove the already defined player "_Nick123_" from the whitelist too.
+
+# REMOVE
+
+**Command:** `/lwc -remove protection`
+
+**Alias:** `/lwc -r protection`, `/unlock`, `/cremove`
+
+**Desc:** Removes protection from a block no matter the type of protection there had.
 
 # ADMIN Commands
 - **`/lwc admin view`** - View a protected inventory as if you were standing beside it using the protection's id
