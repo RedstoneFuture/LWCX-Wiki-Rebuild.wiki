@@ -1,5 +1,7 @@
 Here you can find the configuration for the many different files in the LWC folder. Be sure not to touch what you're not sure about, and make sure you use spaces, not tabs.
 
+- [Custom Locales](https://github.com/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration/_edit#custom-locales)
+
 # Custom Locales
 
 LWC supports a wide selection of default locales (languages), which you can view [here](https://github.com/pop4959/LWCX/tree/master/src/lang).
