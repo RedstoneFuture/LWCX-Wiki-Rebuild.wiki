@@ -284,7 +284,9 @@ Regions that LWC protections SHOULD be allowed in
 ```
 Regions that LWC protections should NOT be allowed in
 
-# towny.yml (for [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) integration)
+# towny.yml
+
+= for [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) integration
 
 ## towny
 
