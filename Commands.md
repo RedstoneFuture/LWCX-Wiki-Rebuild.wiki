@@ -6,6 +6,22 @@
 
 **Desc:** Punch a protection to view information on it. For some block details you need access to the block.
 
+# LIMITS
+
+**Command:** `/lwc -info limits`
+
+**Alias:** `/lwc -i limits`, `/climits`
+
+**Desc:** View the number of protections you own, and the number you are allowed to create.
+
+# UNLOCK
+
+**Command:** `/lwc -unlock`
+
+**Alias:** `/lwc -u`, `/cunlock`
+
+**Desc:** Unlock a password-protected block.
+
 # CREATE a protection
 
 With the **/core.yml** you can add custom blocks to enable the manual block protection via commands. Additionally, it's possible to activate the "**autoRegister**" to protect the blocks with placing.
