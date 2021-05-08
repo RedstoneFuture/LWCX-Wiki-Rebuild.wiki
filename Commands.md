@@ -1,12 +1,3 @@
-With the **/core.yml** you can add custom blocks to enable the manual block protection via commands. Additionally, it's possible to activate the "**autoRegister**" to protect the blocks with placing.
-
-All blocks you can protect with different types with various behaviors for other people there want to interact with it:
-- private: `/cprivate` [» more infos](#private-protection)
-- public: `/cpublic` [» more infos](#public-protection)
-- password protection: `/cpassword` [» more infos](#password-protection)
-- open for donation: `/cdonation` [» more infos](#donation-protection)
-- only to display the input: `/cdisplay` [» more infos](#display-protection)
-
 # INFO
 
 **Command:** `/lwc -info`
@@ -24,6 +15,15 @@ All blocks you can protect with different types with various behaviors for other
 **Desc:** Removes protection from a block no matter the type of protection there had.
 
 # CREATE a protection
+
+With the **/core.yml** you can add custom blocks to enable the manual block protection via commands. Additionally, it's possible to activate the "**autoRegister**" to protect the blocks with placing.
+
+All blocks you can protect with different types with various behaviors for other people there want to interact with it:
+- private: `/cprivate` [» more infos](#private-protection)
+- public: `/cpublic` [» more infos](#public-protection)
+- password protection: `/cpassword` [» more infos](#password-protection)
+- open for donation: `/cdonation` [» more infos](#donation-protection)
+- only to display the input: `/cdisplay` [» more infos](#display-protection)
 
 ## PRIVATE protection
 
