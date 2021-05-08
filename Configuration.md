@@ -1,6 +1,13 @@
 Here you can find the configuration for the many different files in the LWC folder. Be sure not to touch what you're not sure about, and make sure you use spaces, not tabs.
 
-- [Custom Locales](https://github.com/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration/_edit#custom-locales)
+- [Custom Locales](#custom-locales)
+- [core.yml](#coreyml)
+- [doors.yml](#economyyml)
+- [economy.yml](#economyyml)
+- [limitsv2.yml](#limitsv2yml)
+- [magnet.yml](#magnetyml)
+- [worldguard.yml](#worldguardyml)
+- [towny.yml](#townyyml)
 
 # Custom Locales
 
@@ -197,6 +204,10 @@ Actions: toggle: the door will just open if it's closed, or close if it's opened
 
 ` interval: 3`
 The amount of seconds after opening a door for it to close. No effect if openAndClose name is not being used.
+
+# economy.yml
+
+TODO
 
 # limitsv2.yml
 
