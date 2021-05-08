@@ -107,7 +107,7 @@ You can add more than one user and/or group per command.
 **Desc:** Removes protection from a block no matter the type of protection there had.
 
 # ADMIN Commands
-- **`/lwc admin view`** - View a protected inventory as if you were standing beside it using the protection's id
+- **`/lwc admin view`** - View a protected inventory as if you were standing beside it using the protection's ID
 - **`/lwc admin find`** - View all protections created by a player
 - **`/lwc admin forceowner`** - Change the owner of a protection
 - **`/lwc admin forceownerall`** - Change the owner of all of a player's protections
