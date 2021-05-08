@@ -4,4 +4,4 @@ LWC is the longest-lived single block **protection plugin**, that protects both 
 
 # important links
 
-Spigot project page: [here](https://www.spigotmc.org/resources/lwc-extended.69551)
+- Spigot project page: [here](https://www.spigotmc.org/resources/lwc-extended.69551)
