@@ -7,7 +7,7 @@ Here you can find the configuration for the many different files in the LWC fold
 - [limitsv2.yml](#limitsv2yml)
 - [magnet.yml](#magnetyml)
 - [worldguard.yml](#worldguardyml)
-- [towny.yml](#townyyml)
+- [towny.yml](#townyyml) (for [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) integration)
 
 # Custom Locales
 
@@ -285,8 +285,6 @@ Regions that LWC protections SHOULD be allowed in
 Regions that LWC protections should NOT be allowed in
 
 # towny.yml
-
-= for [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) integration
 
 ## towny
 
