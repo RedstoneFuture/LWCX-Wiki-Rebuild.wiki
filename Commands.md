@@ -119,7 +119,6 @@ You can add more than one user and/or group per command.
 - **`/lwc admin report`** - View the LWC performance report
 - **`/lwc admin convert`** - Convert another plugin's database to LWC
 - **`/lwc admin clear`** - Either removes all protections or all permissions from the protections
-<br />
 
 # HISTORY
 
