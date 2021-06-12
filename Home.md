@@ -4,7 +4,7 @@ LWC is the longest-lived single block **protection plugin**, that protects both 
 
 LWCX supports **CraftBukkit, Spigot, and PaperMC servers** and works basically from **MC 1.8.x to 1.6.x**.
 
-![](https://www.spigotmc.org/data/resource_icons/69/69551.jpg?1612438539)
+![plugin logo](https://www.spigotmc.org/data/resource_icons/69/69551.jpg?1612438539)
 
 
 # Important Links
