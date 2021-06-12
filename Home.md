@@ -9,6 +9,6 @@ LWCX supports **CraftBukkit, Spigot, and PaperMC servers** and works basically f
 
 # Important Links
 
-- Spigot project page: [here](https://www.spigotmc.org/resources/lwc-extended.69551)
-- Dev Builds: [here](https://ci.ender.zone/job/LWCX)
-- Project Discord: [here](https://discord.gg/PHpuzZS)
+- Spigot project page: [» here](https://www.spigotmc.org/resources/lwc-extended.69551)
+- Dev Builds: [» here](https://ci.ender.zone/job/LWCX)
+- Project Discord: [» here](https://discord.gg/PHpuzZS)
