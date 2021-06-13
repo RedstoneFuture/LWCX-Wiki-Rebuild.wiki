@@ -105,4 +105,4 @@ For example, with this permission set, you cannot open even unprotected chests (
 | convert | `lwc.admin.convert` | false |
 | clear | `lwc.admin.clear` | false |
 
-**`lwc.admin`:** It gives them destructive powers along with the ability to view and remove any protection at will. The player can essentially delete every protection if they are not careful with one command. They also have access to any command under `/lwc admin`. Down't include the `lwc.protect` permission. (Default: `false`)
+**`lwc.admin`:** It gives them destructive powers along with the ability to view and remove any protection at will. The player can essentially delete every protection if they are not careful with one command. They also have access to any Admin Commands. It down't include the `lwc.protect` permission. (Default: `false`)
