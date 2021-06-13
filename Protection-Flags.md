@@ -8,6 +8,17 @@ All
 
 # Redstone
 
+By default this flag will disable redstone mechanics on the protections. The default behavior you can configurate in the `core.yml`:
+
+```yml
+protections:
+    denyRedstone: true
+```
+
+The redstone flag either disables or enables redstone use on the protection.
+
+- **Command:** `/lwc flag redstone <"true" or "false">`
+
 - **Permission:** `lwc.flag.redstone`
 
 # Autoclose
@@ -28,17 +39,34 @@ With this flag you can prevent or allow the block destruction at explosions.
 
 ## Hopper
 
-By default, hoppers can not interact with protections to prevent griefing. This flag sets the hopper behavior when they're built to **insert / extract items** from protected inventory blocks, such as chests.
+By default, hoppers can not interact with protections to prevent griefing. The default behavior you can configurate in the `core.yml`:
+
+```yml
+protections:
+    denyHoppers: true
+```
+
+This flag sets the hopper behavior when they're built to **insert / extract items** from protected inventory blocks, such as chests.
 
 > **Note:** The "Hopperin" and "Hopperout" flag are childrends of the "Hopper" flag. Activate the behavior with a activation by one of them. Deactivate the behavior with a deactivation of the "Hopper" AND the "Hopperin" / "Hopperout" flag.
 
+- **Command:** `/lwc flag hopper <"true" or "false">`
+
 ## Hopperin
 
-This flag is a child of the "Hopper" flag. This flag sets the hopper behavior when they're built to **insert items** from protected inventory blocks, such as chests.
+This flag sets the hopper behavior when they're built to **insert items** from protected inventory blocks, such as chests.
+
+> **Note:** This flag is a child of the "Hopper" flag. Activate the behavior with a activation by one of them. Deactivate the behavior with a deactivation of the "Hopper" AND the "Hopperin" flag.
+
+- **Command:** `/lwc flag hopperin <"true" or "false">`
 
 ## Hopperout
 
-This flag is a child of the "Hopper" flag. This flag sets the hopper behavior when they're built to **extract items** from protected inventory blocks, such as chests.
+This flag sets the hopper behavior when they're built to **extract items** from protected inventory blocks, such as chests.
+
+> **Note:** This flag is a child of the "Hopper" flag. Activate the behavior with a activation by one of them. Deactivate the behavior with a deactivation of the "Hopper" AND the "Hopperout" flag.
+
+- **Command:** `/lwc flag hopperout <"true" or "false">`
 
 # Exemption
 
