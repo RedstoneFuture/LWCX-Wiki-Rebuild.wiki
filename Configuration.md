@@ -69,13 +69,13 @@ Block IDs to automatically blocks from /lwc admin purge, /lwc admin expire, etc.
 `optOut: false`
 Unused. You can now disable Metrics from the PluginMetrics/config.yml file.
 
-```
+```yml
 blacklistedBlocks:
 - hopper
 ```
 Blocks that cannot be placed around someone else's protection. This is most useful
 
-```
+```yml
 blacklistedPlayers:
 - player
 ```
@@ -154,7 +154,7 @@ If true, users will be prevented from removing a protection they own. Only LWC a
 Here, you can add, remove, or modify blocks that may be protected. Any block listed [in the Spigot Material API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) can be added here. Entries must match exactly the name on that page, in lowercase. Keep in mind that the page lists all materials in MineCraft, and not just blocks.
 
 Example configuration:
-```
+```yml
     blocks:
         chest:
             enabled: true
@@ -178,13 +178,15 @@ Whether to automatically lock the block as it's placed.
 
 ## modes
 
-```    droptransfer:
+```yml
+    droptransfer:
         enabled: true
         crossWorld: false
 ```
 Whether or not drop transfer mode is enabled. (Dropped items go to a chest)
 
-```    persist:
+```yml
+    persist:
         enabled: true
 ```
 Whether or not persist mode is enabled. (Commands will be automatically repeated)
@@ -213,8 +215,9 @@ TODO
 
 #### Use this if you want to set up limits for how many protections players are allowed to have. Configurable per block, with a default, for everyone, groups, or players.
 
-Example configuration:
-```
+**Example configuration:**
+
+```yml
 # default to unlimited protections
 defaults:
     default: unlimited
@@ -252,7 +255,7 @@ The radius around containers that they will suck up
 `perSweep: 10`
 How many items to check per sweep (per world). It is HIGHLY UNRECOMMENDED to use a very high value.
 
-```
+```yml
     blacklist:
         - dirt
         - stone
@@ -272,13 +275,13 @@ If true, protections will be allowed in non-regioned areas
 `requireBuildRights: true`
 If the player needs to have build rights in a region to be able to protect blocks using LWC
 
-```
+```yml
     regions:
         - '*'
 ```
 Regions that LWC protections SHOULD be allowed in
 
-```
+```yml
     blacklistedRegions:
         - 'Region1'
 ```
