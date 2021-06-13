@@ -1,4 +1,4 @@
-# INFO
+# Info
 
 **Command:** `/lwc -info`
 
@@ -6,7 +6,7 @@
 
 **Desc:** Punch a protection to view information on it. For some block details you need access to the block.
 
-# LIMITS
+# Limits
 
 **Command:** `/lwc -info limits`
 
@@ -14,7 +14,7 @@
 
 **Desc:** View the number of protections you own, and the number you are allowed to create.
 
-# UNLOCK
+# Unlock
 
 **Command:** `/lwc -unlock`
 
@@ -22,7 +22,7 @@
 
 **Desc:** Unlock a password-protected block.
 
-# CREATE a protection
+# Create A protection
 
 With the **/core.yml** you can add custom blocks to enable the manual block protection via commands. Additionally, it's possible to activate the "**autoRegister**" to protect the blocks with placing.
 
@@ -33,7 +33,7 @@ All blocks you can protect with different types with various behaviors for other
 - open for donation: `/cdonation` [» more infos](#donation-protection)
 - only to display the input: `/cdisplay` [» more infos](#display-protection)
 
-## PRIVATE protection
+## Private protection
 
 **Command:** `/lwc -create private [exception]`
 
@@ -43,7 +43,7 @@ All blocks you can protect with different types with various behaviors for other
 
 With the optional exception you add some protection exception for spefific players or groups. [» more infos](#protection-exception)
 
-## PUBLIC protection
+## Public protection
 
 **Command:** `/lwc -create public`
 
@@ -51,7 +51,7 @@ With the optional exception you add some protection exception for spefific playe
 
 **Desc:** Create a public protection: anyone can use a public protection, but no one can unlock it except for the owner.
 
-## PASSWORD protection
+## Password protection
 
 **Command:** `/lwc -create password <password>`
 
@@ -59,7 +59,7 @@ With the optional exception you add some protection exception for spefific playe
 
 **Desc:** Create a password protection: every time you log in you need to unlock the block with `/cunlock` and the password. Anyone who knows the password can access the protection.
 
-## DONATION protection
+## Donation protection
 
 **Command:** `/lwc -create donation [exception]`
 
@@ -69,7 +69,7 @@ With the optional exception you add some protection exception for spefific playe
 
 With the optional exception you add some protection exception for spefific players or groups. [» more infos](#protection-exception)
 
-## DISPLAY protection
+## Display protection
 
 **Command:** `/lwc -create display [exception]`
 
@@ -79,7 +79,7 @@ With the optional exception you add some protection exception for spefific playe
 
 With the optional exception you add some protection exception for spefific players or groups. [» more infos](#protection-exception)
 
-# PROTECTION EXCEPTION
+# Protection Exception
 
 With some commands you can define various protection exceptions for a block:
 
@@ -98,7 +98,7 @@ You can add more than one user and/or group per command.
 - `/lwc -c private @pop4959` - creates a private protection for yourself, and the player "_pop4959_", who may also modify the protection
 - `/cmodify g:vip Lola123 -Nick123` - modified an exist protection: add the group "_vip_" and the user "_Lola123_" to the whitelist and remove the already defined player "_Nick123_" from the whitelist too.
 
-# REMOVE
+# Remove
 
 **Command:** `/lwc -remove protection`
 
@@ -106,7 +106,7 @@ You can add more than one user and/or group per command.
 
 **Desc:** Removes protection from a block no matter the type of protection there had.
 
-# ADMIN Commands
+# Admin Commands
 - **`/lwc admin view`** - View a protected inventory as if you were standing beside it using the protection's ID
 - **`/lwc admin find`** - View all protections created by a player
 - **`/lwc admin forceowner`** - Change the owner of a protection
@@ -120,7 +120,15 @@ You can add more than one user and/or group per command.
 - **`/lwc admin convert`** - Convert another plugin's database to LWC
 - **`/lwc admin clear`** - Either removes all protections or all permissions from the protections
 
-# HISTORY
+# Protection Flags
+
+All about the Protection Flags found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags).
+
+# Player modes
+
+All about the Player modes found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Player-modes).
+
+# History
 
 - **`/lwc history <player name>`** - Search the history
 - **`/lwc details <history id>`** - Display details from "History ID" obtained from `/lwc history`
