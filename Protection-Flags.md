@@ -1,0 +1,1 @@
+LWC has multiple protection flags which enhance protections in very specific ways.
