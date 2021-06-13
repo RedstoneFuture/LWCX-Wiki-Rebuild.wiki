@@ -6,4 +6,4 @@ You can cleanup any protections that do not physically exist anymore by typing `
 
 # Expire Delete
 
-You can also delete protections that have not been opened / accessed for a period of time. You can do this by typing `/lwc admin expire <time period>`. An example would be, `/lwc admin expire 1 month`. This would delete ALL protections that have not been opened/accessed after 1 month.
+You can also delete protections that have not been opened / accessed for a period of time. You can do this by typing `/lwc admin expire <time period>`. An example would be, `/lwc admin expire 1 month`. This would delete ALL protections that have not been opened / accessed after 1 month.
