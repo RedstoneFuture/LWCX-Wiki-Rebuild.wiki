@@ -89,6 +89,8 @@ With the optional exception you add some protection exception for specific playe
 
 **Alias:** `/lwc -m`, `/cmodify`
 
+**Permission:** `lwc.modify`
+
 **Desc:** Modify an existing protection.
 
 With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
