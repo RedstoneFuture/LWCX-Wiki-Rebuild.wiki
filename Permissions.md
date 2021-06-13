@@ -14,7 +14,9 @@
 
 # Autoprotect
 
-**`lwc.autoprotect`:** Gives you access to creating automatic protections, provided they are set to auto register in the `core.yml`. (Default: `false`)
+**`lwc.autoprotect`:** Gives you access to creating automatic protections. (Default: `false`)
+
+This is provided they are set to auto register in the `core.yml`.
 
 **Example:** If a user place a `chest` and have the permission for autoprotect, it will instantly protect as "private".
 
