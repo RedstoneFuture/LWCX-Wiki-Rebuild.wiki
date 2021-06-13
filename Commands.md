@@ -28,7 +28,25 @@
 
 # Create A protection
 
-With the **/core.yml** you can add custom blocks to enable the manual block protection via commands. Additionally, it's possible to activate the "**autoRegister**" to protect the blocks with placing.
+In the `core.yml` you can add custom blocks to enable the manual block protection via commands. Additionally, it's possible to activate the "**autoRegister**" to protect the blocks with placing.
+
+**Example:** If a user place a `chest` and have the permission for autoprotect, it will instantly protect as "private".
+
+```yml
+    blocks:
+        CHEST:
+            enabled: true
+            autoRegister: private
+```
+
+For blocks without the `autoregister` option, it will only protect by command:
+
+```yml
+        LECTERN:
+            enabled: true
+```
+
+Blocks there aren't register in this config part can't protect.
 
 All blocks you can protect with different types with various behaviors for other people there want to interact with it:
 - private: `/cprivate` [» more infos](#private-protection)
