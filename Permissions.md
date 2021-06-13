@@ -8,6 +8,7 @@
 |:---|:---|:---|
 | protection info | `lwc.info` | false |
 | unlock | `lwc.unlock` | false |
+| modify | `lwc.modify` | false |
 | remove | `lwc.remove` | false |
 
 ## Create a protection
