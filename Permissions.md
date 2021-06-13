@@ -62,3 +62,12 @@ For example, with this permission set, you cannot open even unprotected chests (
 | Droptransfer mode | `lwc.mode.droptransfer` | false |
 
 **`lwc.allmodes`:** Gives you access to every usable mode, provided they are already disabled in the `core.yml`. (Default: `false`)
+
+# Staff permissions
+
+| Node | Description | Default
+|:---|:---|:---|
+| open anyone's protection but not remove them | `lwc.mod` | false |
+| shows protection notices ¹ | `lwc.shownotices` | op |
+
+¹ For example, when they click on a protection they can access, they will see `Notice: This XXXX is protected by YYY`. This is mainly useful for administrative roles so that you know that a chest you opened is protected by LWC and who it is protected by.
