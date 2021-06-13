@@ -4,9 +4,11 @@
 
 **Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands)
 
-## Info
-
-**`lwc.info`:** Allows you to view the owner and other misc data on a protection. (Default: `false`)
+| Node | Description | Default
+|:---|:---|:---|
+| protection info | `lwc.info` | false |
+| unlock | `lwc.unlock` | false |
+| remove | `lwc.remove` | false |
 
 ## Create a protection
 
@@ -19,10 +21,6 @@
 | Password protection | `lwc.create.password` | false |
 | Donation protection | `lwc.create.donation` | false |
 | Display protection | `lwc.create.display` | false |
-
-## Remove
-
-**`lwc.autoprotect`:** Allows you to remove protections you own. (Default: `false`)
 
 # Autoprotect
 
