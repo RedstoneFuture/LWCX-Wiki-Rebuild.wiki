@@ -27,3 +27,16 @@
 | Exemption flag | `lwc.flag.exemption` | false |
 
 **`lwc.allflags`:** Gives you access to every usable flag. (Default: `false`)
+
+# Player modes
+
+**Full tutorial about this feature:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Player-modes)
+
+| Node | Description | Default
+|:---|:---|:---|
+| Persist mode | `lwc.mode.persist` | false |
+| Nolock mode | `lwc.mode.nolock` | false |
+| Nospam mode | `lwc.mode.nospam` | false |
+| Droptransfer mode | `lwc.mode.droptransfer` | false |
+
+**`lwc.allmodes`:** Gives you access to every usable mode, provided they are already disabled in the `core.yml`. (Default: `false`)
