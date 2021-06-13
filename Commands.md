@@ -16,16 +16,6 @@
 
 **Desc:** View the number of protections you own, and the number you are allowed to create.
 
-# Unlock
-
-**Command:** `/lwc -unlock`
-
-**Alias:** `/lwc -u`, `/cunlock`
-
-**Permission:** `lwc.unlock`
-
-**Desc:** Unlock a password-protected block.
-
 # Create A protection
 
 In the `core.yml` you can add custom blocks to enable the manual block protection and optional the auto protection with block place. The full instruction to the block configuration you found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks). Blocks there aren't register in this config part can't protect.
@@ -92,6 +82,26 @@ With the optional exception you add some protection exception for specific playe
 **Desc:** Create a display protection: anyone can view the protection's contents, but cannot modify them.
 
 With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
+
+# Modify
+
+**Command:** `/lwc -modify [exception]`
+
+**Alias:** `/lwc -m`, `/cmodify`
+
+**Desc:** Modify an existing protection.
+
+With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
+
+# Unlock
+
+**Command:** `/lwc -unlock`
+
+**Alias:** `/lwc -u`, `/cunlock`
+
+**Permission:** `lwc.unlock`
+
+**Desc:** Unlock a password-protected block.
 
 # Protection Exception
 
