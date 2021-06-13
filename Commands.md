@@ -4,6 +4,8 @@
 
 **Alias:** `/lwc -i`, `/lwci`
 
+**Permission:** `lwc.info`
+
 **Desc:** Punch a protection to view information on it. For some block details you need access to the block.
 
 # Limits
@@ -19,6 +21,8 @@
 **Command:** `/lwc -unlock`
 
 **Alias:** `/lwc -u`, `/cunlock`
+
+**Permission:** `lwc.unlock`
 
 **Desc:** Unlock a password-protected block.
 
@@ -39,6 +43,8 @@ All blocks you can protect with different types with various behaviors for other
 
 **Alias:** `/lwc -c private`, `/lock`, `/cprivate`
 
+**Permission:** `lwc.create.private`
+
 **Desc:** Create a private protection: only you are able to access the block.
 
 With the optional exception you add some protection exception for spefific players or groups. [» more infos](#protection-exception)
@@ -49,6 +55,8 @@ With the optional exception you add some protection exception for spefific playe
 
 **Alias:** `/lwc -c public`, `/cpublic`
 
+**Permission:** `lwc.create.public`
+
 **Desc:** Create a public protection: anyone can use a public protection, but no one can unlock it except for the owner.
 
 ## Password protection
@@ -57,6 +65,8 @@ With the optional exception you add some protection exception for spefific playe
 
 **Alias:** `/lwc -c password`, `/cpassword`
 
+**Permission:** `lwc.password`
+
 **Desc:** Create a password protection: every time you log in you need to unlock the block with `/cunlock` and the password. Anyone who knows the password can access the protection.
 
 ## Donation protection
@@ -64,6 +74,8 @@ With the optional exception you add some protection exception for spefific playe
 **Command:** `/lwc -create donation [exception]`
 
 **Alias:** `/lwc -c donation`, `/cdonation`
+
+**Permission:** `lwc.create.donation`
 
 **Desc:** Create a donation protection: anyone can put items inside the protection, but they cannot be taken back out.
 
@@ -74,6 +86,8 @@ With the optional exception you add some protection exception for spefific playe
 **Command:** `/lwc -create display [exception]`
 
 **Alias:** `/lwc -c display`, `/cdisplay`
+
+**Permission:** `lwc.create.display`
 
 **Desc:** Create a display protection: anyone can view the protection's contents, but cannot modify them.
 
