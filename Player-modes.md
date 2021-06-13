@@ -3,3 +3,5 @@
 # Nolock mode
 
 # Nospam mode
+
+# Droptransfer mode
