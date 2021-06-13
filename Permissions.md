@@ -24,18 +24,9 @@
 
 # Autoprotect
 
+**Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks)
+
 **`lwc.autoprotect`:** Gives you access to creating automatic protections. (Default: `false`)
-
-This is provided they are set to auto register in the `core.yml`.
-
-**Example:** If a user place a `chest` and have the permission for autoprotect, it will instantly protect as "private".
-
-```yml
-    blocks:
-        CHEST:
-            enabled: true
-            autoRegister: private
-```
 
 # Protection Flags
 
