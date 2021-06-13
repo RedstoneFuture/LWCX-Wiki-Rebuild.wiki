@@ -19,7 +19,7 @@ Open this file in your favourite text editor. It will be empty. You may want to 
 
 Finally, make sure you change the `core.locale` setting in the `core.yml` file to match your `LOCALE`. Yes, it's that easy!
 
-Note: Please consider making a pull request and merging your changes if you are either improving an existing locale, or adding a new one for a language that is not currently supported by default.
+> **Note:** Please consider making [a pull request](https://github.com/pop4959/LWCX/pulls) and merging your changes if you are either improving an existing locale, or adding a new one for a language that is not currently supported by default.
 
 # core.yml
 
