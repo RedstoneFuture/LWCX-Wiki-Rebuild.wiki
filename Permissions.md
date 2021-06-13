@@ -1,6 +1,6 @@
 > **Note:** All modern permission plugins support wildcard permissions. Some wildcard permissions are defined in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) manually, so if you have permission priorisation problems wth grouped or whildcard permissions, check this file at first to validate the prio based of child permission and the default value.
 
-# Basic Commands
+# Basic Permissions
 
 **Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands)
 
@@ -23,19 +23,13 @@
 | Donation protection | `lwc.create.donation` | false |
 | Display protection | `lwc.create.display` | false |
 
-# Autoprotect
+## Autoprotect
 
 **Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks)
 
 **`lwc.autoprotect`:** Gives you access to creating automatic protections. (Default: `false`)
 
-# Access Deny
-
-**`lwc.deny`:** Denys you access to any block LWC can protect based your [block configuration](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks). (Default: `false`)
-
-For example, with this permission set, you cannot open even unprotected chests (if protectable).
-
-# Protection Flags
+## Protection Flags
 
 **Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags)
 
@@ -49,6 +43,26 @@ For example, with this permission set, you cannot open even unprotected chests (
 | Exemption flag | `lwc.flag.exemption` | false |
 
 **`lwc.allflags`:** Gives you access to every usable flag. (Default: `false`)
+
+## Basic Permission Pack
+
+**`lwc.protect`:** The main permission node that is given to players by default. **(Default: `true`)**
+
+It allows players to:
+
+ - `lwc.info`
+ - `lwc.modify`
+ - `lwc.unlock`
+ - `lwc.remove`
+ - `lwc.create.∗`
+ - `lwc.autoprotect`
+ - `lwc.flag.∗`
+
+# Access Deny
+
+**`lwc.deny`:** Denys you access to any block LWC can protect based your [block configuration](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks). (Default: `false`)
+
+For example, with this permission set, you cannot open even unprotected chests (if protectable).
 
 # Player modes
 
