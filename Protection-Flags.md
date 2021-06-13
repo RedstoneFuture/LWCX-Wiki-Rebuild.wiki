@@ -23,6 +23,8 @@ The redstone flag either disables or enables redstone use on the protection.
 
 # Autoclose
 
+- **Command:** `/lwc flag autoclose <"true" or "false">` or `/cautoclose <"true" or "false">`
+
 - **Permission:** `lwc.flag.autoclose`
 
 # Allowexplosions
