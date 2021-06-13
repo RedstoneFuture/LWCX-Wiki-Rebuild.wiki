@@ -47,7 +47,7 @@ All blocks you can protect with different types with various behaviors for other
 
 **Desc:** Create a private protection: only you are able to access the block.
 
-With the optional exception you add some protection exception for spefific players or groups. [» more infos](#protection-exception)
+With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
 
 ## Public protection
 
@@ -79,7 +79,7 @@ With the optional exception you add some protection exception for spefific playe
 
 **Desc:** Create a donation protection: anyone can put items inside the protection, but they cannot be taken back out.
 
-With the optional exception you add some protection exception for spefific players or groups. [» more infos](#protection-exception)
+With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
 
 ## Display protection
 
@@ -91,7 +91,7 @@ With the optional exception you add some protection exception for spefific playe
 
 **Desc:** Create a display protection: anyone can view the protection's contents, but cannot modify them.
 
-With the optional exception you add some protection exception for spefific players or groups. [» more infos](#protection-exception)
+With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
 
 # Protection Exception
 
