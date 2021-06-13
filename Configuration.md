@@ -113,10 +113,10 @@ The interval between pinging the MySQL server to keep it alive (in seconds)
 ## protections
 
 `denyRedstone: false`
-Whether or not to prevent redstone from opening doors and stuff.
+Whether or not to prevent redstone from opening doors and stuff. The player can change this behavior with the ["Redstone" protection flag](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags#redstone) if they have the permission.
 
-`denyHoppers: true`
-Whether hoppers will be blocked by default. If true, you must use '/chopper on' to enable hopper use on a protected container.
+`denyHoppers: false`
+Whether hoppers will be blocked by default. The player can change this behavior with the ["Hopper", "Hopperin" and "Hopperout" protection flag](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags#hopper-flags) if they have the permission.
 
 `autoRegister: off`
 Whether or not to lock a block as soon as it's placed.
