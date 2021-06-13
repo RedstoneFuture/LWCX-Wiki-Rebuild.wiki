@@ -1,5 +1,17 @@
 > **Note:** All permissions and permission are define in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) of LWCX.
 
+# Create a protection
+
+**Full tutorial about this feature:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#create-a-protection)
+
+| Node | Description | Default
+|:---|:---|:---|
+| Private protection | `lwc.create.private` | false |
+| Public protection | `lwc.create.public` | false |
+| Password protection | `lwc.create.password` | false |
+| Donation protection | `lwc.create.donation` | false |
+| Display protection | `lwc.create.display` | false |
+
 # Autoprotect
 
 **`lwc.autoprotect`:** Gives you access to creating automatic protections, provided they are set to auto register in the `core.yml`.
