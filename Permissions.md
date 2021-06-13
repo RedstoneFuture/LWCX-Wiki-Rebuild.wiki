@@ -77,7 +77,7 @@ For example, with this permission set, you cannot open even unprotected chests (
 
 **`lwc.allmodes`:** Gives you access to every usable mode, provided they are already disabled in the `core.yml`. (Default: `false`)
 
-# Staff permissions
+# Staff Permissions
 
 | Node | Description | Default
 |:---|:---|:---|
@@ -85,3 +85,24 @@ For example, with this permission set, you cannot open even unprotected chests (
 | shows protection notices ¹ | `lwc.shownotices` | op |
 
 ¹ For example, when they click on a protection they can access, they will see `Notice: This XXXX is protected by YYY`. This is mainly useful for administrative roles so that you know that a chest you opened is protected by LWC and who it is protected by.
+
+## Admin Commands
+
+**Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#admin-commands)
+
+| Node | Description | Default
+|:---|:---|:---|
+| view | `lwc.admin.view` | false |
+| find | `lwc.admin.find` | false |
+| forceowner | `lwc.admin.forceowner` | false |
+| forceownerall | `lwc.admin.forceownerall` | false |
+| remove | `lwc.admin.remove` | false |
+| purge | `lwc.admin.purge` | false |
+| cleanup | `lwc.admin.cleanup` | false |
+| version | `lwc.admin.version` | false |
+| update | `lwc.admin.update` | false |
+| report | `lwc.admin.report` | false |
+| convert | `lwc.admin.convert` | false |
+| clear | `lwc.admin.clear` | false |
+
+**`lwc.admin`:** It gives them destructive powers along with the ability to view and remove any protection at will. The player can essentially delete every protection if they are not careful with one command. They also have access to any command under `/lwc admin`. Down't include the `lwc.protect` permission. (Default: `false`)
