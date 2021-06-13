@@ -1,4 +1,6 @@
-> **Note:** All permissions and permission are define in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) of LWCX. Additionally, some Wildcard are defined in this file too, so if you have permisison priorisation problems, check this file to validate it.
+> **Note:** All permissions and permission are define in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) of LWCX.
+
+> **WARN:** All modern permission plugins support wildcard permissions. Some wildcard permissions are defined in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) manually, so if you have permission priorisation problems wth grouped or whildcard permissions, check this file at first to validate the prio based of child permission and the default value.
 
 # Basic Commands
 
