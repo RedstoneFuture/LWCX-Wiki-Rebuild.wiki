@@ -65,7 +65,7 @@ With the optional exception you add some protection exception for spefific playe
 
 **Alias:** `/lwc -c password`, `/cpassword`
 
-**Permission:** `lwc.password`
+**Permission:** `lwc.create.password`
 
 **Desc:** Create a password protection: every time you log in you need to unlock the block with `/cunlock` and the password. Anyone who knows the password can access the protection.
 
