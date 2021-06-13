@@ -118,6 +118,8 @@ You can add more than one user and/or group per command.
 
 **Alias:** `/lwc -r protection`, `/unlock`, `/cremove`
 
+**Permission:** `lwc.remove`
+
 **Desc:** Removes protection from a block no matter the type of protection there had.
 
 # Admin Commands
