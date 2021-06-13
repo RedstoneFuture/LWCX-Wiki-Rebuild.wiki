@@ -1,4 +1,4 @@
-> **Note:** All permissions and permission are define in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) of LWCX.
+> **Note:** All permissions and permission are define in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) of LWCX. Additionally, some Wildcard are defined in this file too, so if you have permisison priorisation problems, check this file to validate it.
 
 # Basic Commands
 
