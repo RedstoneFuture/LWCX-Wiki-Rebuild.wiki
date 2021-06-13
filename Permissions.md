@@ -29,6 +29,12 @@
 
 **`lwc.autoprotect`:** Gives you access to creating automatic protections. (Default: `false`)
 
+# Access Deny
+
+**`lwc.deny`:** Denys you access to any block LWC can protect based your [block configuration](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks). (Default: `false`)
+
+For example, with this permission set, you cannot open even unprotected chests (if protectable).
+
 # Protection Flags
 
 **Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags)
