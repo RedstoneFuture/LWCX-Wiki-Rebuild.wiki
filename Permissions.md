@@ -1,8 +1,16 @@
 > **Note:** All permissions and permission are define in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) of LWCX.
 
-# Create a protection
+# Basic Commands
 
-**Full tutorial about this feature:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#create-a-protection)
+**Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands)
+
+## Info
+
+**`lwc.info`:** Allows you to view the owner and other misc data on a protection. (Default: `false`)
+
+## Create a protection
+
+**Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#create-a-protection)
 
 | Node | Description | Default
 |:---|:---|:---|
@@ -11,6 +19,10 @@
 | Password protection | `lwc.create.password` | false |
 | Donation protection | `lwc.create.donation` | false |
 | Display protection | `lwc.create.display` | false |
+
+## Remove
+
+**`lwc.autoprotect`:** Allows you to remove protections you own. (Default: `false`)
 
 # Autoprotect
 
@@ -29,7 +41,7 @@ This is provided they are set to auto register in the `core.yml`.
 
 # Protection Flags
 
-**Full tutorial about this feature:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags)
+**Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags)
 
 | Node | Description | Default
 |:---|:---|:---|
@@ -44,7 +56,7 @@ This is provided they are set to auto register in the `core.yml`.
 
 # Player modes
 
-**Full tutorial about this feature:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Player-modes)
+**Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Player-modes)
 
 | Node | Description | Default
 |:---|:---|:---|
