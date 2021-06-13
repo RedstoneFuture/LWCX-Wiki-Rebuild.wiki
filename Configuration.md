@@ -171,6 +171,27 @@ Any block listed [in the Spigot Material API](https://hub.spigotmc.org/javadocs/
 `autoRegister: <protection type>`
 = Whether to **automatically lock the block as it's placed**. Without this option it's only possible to protect the block by command.
 
+#### Wildcards
+
+Blocks can also defined with wildcards: a `*` repretent all signs from `a` to `z` with flexible size.
+
+**Example:** Allow to protect all shulker boxes
+
+```yml
+        shulker_box:
+            enabled: true
+            autoRegister: private
+        '*_shulker_box':
+            enabled: true
+            autoRegister: private
+        light_blue_shulker_box:
+            enabled: true
+            autoRegister: private
+        light_gray_shulker_box:
+            enabled: true
+            autoRegister: private
+```
+
 ## modes
 
 ```yml
