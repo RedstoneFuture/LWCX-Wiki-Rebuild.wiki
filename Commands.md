@@ -93,16 +93,6 @@ With the optional exception you add some protection exception for specific playe
 
 With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
 
-# Unlock
-
-**Command:** `/lwc -unlock`
-
-**Alias:** `/lwc -u`, `/cunlock`
-
-**Permission:** `lwc.unlock`
-
-**Desc:** Unlock a password-protected block.
-
 # Protection Exception
 
 With some commands you can define various protection exceptions for a block:
@@ -121,6 +111,16 @@ You can add more than one user and/or group per command.
 - `/cprivate Hidendra g:moderator` - creates a private protection for yourself, the player "_Hidendra_", and the group "_moderator_"
 - `/lwc -c private @pop4959` - creates a private protection for yourself, and the player "_pop4959_", who may also modify the protection
 - `/cmodify g:vip Lola123 -Nick123` - modified an exist protection: add the group "_vip_" and the user "_Lola123_" to the whitelist and remove the already defined player "_Nick123_" from the whitelist too.
+
+# Unlock
+
+**Command:** `/lwc -unlock`
+
+**Alias:** `/lwc -u`, `/cunlock`
+
+**Permission:** `lwc.unlock`
+
+**Desc:** Unlock a password-protected block.
 
 # Remove
 
