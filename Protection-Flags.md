@@ -1,7 +1,5 @@
 LWC has multiple protection flags which enhance similar block protections in very specific ways. You get the flag values of a block with the command `/cinfo`.
 
-All 
-
 # Magnet
 
 - **Permission:** `lwc.flag.magnet`
