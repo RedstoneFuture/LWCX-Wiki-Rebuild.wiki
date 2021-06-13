@@ -150,24 +150,26 @@ If true, users will be prevented from removing a protection they own. Only LWC a
 
 ## blocks
 
-These are the blocks that you want to be able to protect. Here, you can add, remove, or modify blocks that may be protected. Any block listed [in the Spigot Material API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) can be added here. Entries must match exactly the name on that page, in lowercase. (Keep in mind that the page lists all materials in Minecraft, and not just blocks.)
+In this config part you define the blocks that you want to be able to protect, so blocks there aren't register in this config part can't also protect.
+
+Any block listed [in the Spigot Material API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) can be added here. Entries must match exactly the name on that page, in lowercase. (Keep in mind that the page lists all materials in Minecraft, and not just blocks.)
 
 **Example:** If a user place a `chest` and have the permission for autoprotect, it will instantly protect as "private".
 
 ```yml
     blocks:
-        CHEST:
+        chest:
             enabled: true
             autoRegister: private
 ```
 
-#### Options:
+#### Options
 
 `enabled: <"true" or "false">`
-= Whether or not to enable the protection.
+= Whether or not to **enable the protection**.
 
 `autoRegister: <protection type>`
-= Whether to automatically lock the block as it's placed. Without this option it's only possible to protect the block by command.
+= Whether to **automatically lock the block as it's placed**. Without this option it's only possible to protect the block by command.
 
 ## modes
 
