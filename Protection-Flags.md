@@ -2,6 +2,8 @@ LWC has multiple protection flags which enhance similar block protections in ver
 
 # Magnet
 
+- **Command:** `/lwc flag magnet <"true" or "false">` or `/cmagnet <"true" or "false">`
+
 - **Permission:** `lwc.flag.magnet`
 
 # Redstone
@@ -15,7 +17,7 @@ protections:
 
 The redstone flag either disables or enables redstone use on the protection.
 
-- **Command:** `/lwc flag redstone <"true" or "false">`
+- **Command:** `/lwc flag redstone <"true" or "false">` or `/credstone <"true" or "false">`
 
 - **Permission:** `lwc.flag.redstone`
 
@@ -27,7 +29,7 @@ The redstone flag either disables or enables redstone use on the protection.
 
 By default, protected block get also destroy with explosions. With this flag you can prevent or allow the block destruction at explosions.
 
-- **Command:** `/lwc flag allowexplosions <"true" or "false">`
+- **Command:** `/lwc flag allowexplosions <"true" or "false">` or `/callowexplosions <"true" or "false">`
 
 - **Permission:** `lwc.flag.allowexplosions`
 
@@ -48,7 +50,7 @@ This flag sets the hopper behavior when they're built to **insert / extract item
 
 > **Note:** The "Hopperin" and "Hopperout" flag are childrends of the "Hopper" flag. Activate the behavior with a activation by one of them. Deactivate the behavior with a deactivation of the "Hopper" AND the "Hopperin" / "Hopperout" flag.
 
-- **Command:** `/lwc flag hopper <"true" or "false">`
+- **Command:** `/lwc flag hopper <"true" or "false">` or `/chopper <"true" or "false">`
 
 ## Hopperin
 
@@ -56,7 +58,7 @@ This flag sets the hopper behavior when they're built to **insert items** from p
 
 > **Note:** This flag is a child of the "Hopper" flag. Activate the behavior with a activation by one of them. Deactivate the behavior with a deactivation of the "Hopper" AND the "Hopperin" flag.
 
-- **Command:** `/lwc flag hopperin <"true" or "false">`
+- **Command:** `/lwc flag hopperin <"true" or "false">` or `/chopperin <"true" or "false">`
 
 ## Hopperout
 
@@ -64,9 +66,8 @@ This flag sets the hopper behavior when they're built to **extract items** from 
 
 > **Note:** This flag is a child of the "Hopper" flag. Activate the behavior with a activation by one of them. Deactivate the behavior with a deactivation of the "Hopper" AND the "Hopperout" flag.
 
-- **Command:** `/lwc flag hopperout <"true" or "false">`
+- **Command:** `/lwc flag hopperout <"true" or "false">` or `/chopperout <"true" or "false">`
 
 # Exemption
 
 - **Permission:** `lwc.flag.exemption`
-
