@@ -1,7 +1,7 @@
 > **Note:** All permissions and permission are define in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) of LWCX.
 # Protection Flags
 
-**Full tutorial about this feature:** [here](/pop4959/LWCX/wiki/Protection-Flags)
+**Full tutorial about this feature:** [here](#Protection-Flags)
 
 | Node | Description | Default
 |:---|:---|:---|
