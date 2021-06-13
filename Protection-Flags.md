@@ -25,7 +25,7 @@ The redstone flag either disables or enables redstone use on the protection.
 
 # Allowexplosions
 
-With this flag you can prevent or allow the block destruction at explosions.
+By default, protected block get also destroy with explosions. With this flag you can prevent or allow the block destruction at explosions.
 
 - **Command:** `/lwc flag allowexplosions <"true" or "false">`
 
