@@ -7,8 +7,8 @@
 | Node | Description | Default
 |:---|:---|:---|
 | protection info | `lwc.info` | false |
-| unlock | `lwc.unlock` | false |
 | modify | `lwc.modify` | false |
+| unlock | `lwc.unlock` | false |
 | remove | `lwc.remove` | false |
 
 ## Create a protection
