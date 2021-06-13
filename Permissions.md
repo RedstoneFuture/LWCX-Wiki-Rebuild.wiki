@@ -1,4 +1,18 @@
 > **Note:** All permissions and permission are define in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) of LWCX.
+
+# Autoprotect
+
+**`lwc.autoprotect`:** Gives you access to creating automatic protections, provided they are set to auto register in the `core.yml`.
+
+**Example:** If a user place a `chest` and have the permission for autoprotect, it will instantly protect as "private".
+
+```yml
+    blocks:
+        CHEST:
+            enabled: true
+            autoRegister: private
+```
+
 # Protection Flags
 
 **Full tutorial about this feature:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags)
