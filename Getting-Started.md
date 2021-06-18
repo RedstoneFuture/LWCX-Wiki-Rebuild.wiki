@@ -6,7 +6,7 @@ LWC have different protection types with her individual access rules. If you def
 
 | Protection | Description |
 |:---|:---|
-| Private | By default, only you can access the protection. (You are able to add players to your protection — more info below). |
+| Private | By default, only you can access the protection. (You are able to add players to your protection - more info below). |
 | Password | The protection has a set password. You need to enter it each time you log in. This can of course be shared with other players to open it too. |
 | Public | Anyone can access the protection, but no one can protect it for themselves. It's mainly useful for community chests that store items for anyone to use (or a chest in a Factions' Faction for any faction member to use). |
 | Donation | Other players can put things into this protection, but won't be able to take anything out. This can be good for many purposes, such as collecting items from people, or crowdsourcing materials for a build. |
