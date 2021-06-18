@@ -1,7 +1,8 @@
 #### [[Home]]
 #### Installation
 - [[Installation Steps]]
-#### Features
+- [[Upgrade Info to 13.0+ | Upgrad Info to 1.13 and above]]
+#### Features / Tutorials
 - [[Getting Started]]
 - [[Protection Flags]]
 - [[Player modes]]
@@ -11,4 +12,3 @@
 #### [[For Developers]]
 #### Customization
 - [[Configuration]]
-- [[Upgrade Info to 13.0+ | Upgrad Info to 1.13 and above]]
