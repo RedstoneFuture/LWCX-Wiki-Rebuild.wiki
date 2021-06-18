@@ -20,12 +20,17 @@
 
 In the `core.yml` you can add custom blocks to enable the manual block protection and optional the auto protection with block place. The full instruction to the block configuration you found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks). Blocks there aren't register in this config part can't protect.
 
-All blocks you can protect with different types with various behaviors for other people there want to interact with it:
-- private: `/cprivate` [» more infos](#private-protection)
-- public: `/cpublic` [» more infos](#public-protection)
-- password protection: `/cpassword` [» more infos](#password-protection)
-- open for donation: `/cdonation` [» more infos](#donation-protection)
-- only to display the input: `/cdisplay` [» more infos](#display-protection)
+All blocks you can protect **with different types with various behaviors** for other people there want to interact with it:
+
+| Protection | Description | Command |
+|:---|:---|:---|
+| [Private](#private-protection) | Only you can access the protection. | `/cprivate` |
+| [Password](#password-protection) | The protection has a set password. You need to enter it each time you log in. This can of course be shared with other players to open it too. | `/cpassword` |
+| [Public](#public-protection) | Anyone can access the protection. | `/cpublic` |
+| [Donation](#donation-protection) | Anyone can put things into this protection, but won't be able to take anything out. | `/cdonation` |
+| [Display](#display-protection) | The contents of the protection may be viewed by others, but they will not be able to put anything in or take anything out. | `/cdisplay` |
+
+If a player define her own protection, in all types only he is the owner of the block. He and players with a staff permission can change the protection type. It's also able to define the access for other peoples.
 
 ## Private protection
 
