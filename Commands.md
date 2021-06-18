@@ -22,10 +22,10 @@ In the `core.yml` you can add custom blocks to enable the manual block protectio
 
 All blocks you can protect **with different types with various behaviors** for other people there want to interact with it:
 
-| Protection | Description | Command |
+| Protection | Description | one of the Commands |
 |:---|:---|:---|
 | [Private](#private-protection) | Only you can access the protection. | `/cprivate` |
-| [Password](#password-protection) | The protection has a set password. You need to enter it each time you log in. This can of course be shared with other players to open it too. | `/cpassword` |
+| [Password](#password-protection) | The protection has a set password. You need to enter it each time you log in. This can of course be shared with other players to open it too. | `/cpassword <password>` |
 | [Public](#public-protection) | Anyone can access the protection. | `/cpublic` |
 | [Donation](#donation-protection) | Anyone can put things into this protection, but won't be able to take anything out. | `/cdonation` |
 | [Display](#display-protection) | The contents of the protection may be viewed by others, but they will not be able to put anything in or take anything out. | `/cdisplay` |
