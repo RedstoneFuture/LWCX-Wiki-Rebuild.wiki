@@ -54,51 +54,63 @@ Or a private protection, which you own:
 
 <br><br>
 
-You'll probably notice this has an '**Access Control List**' (or ACL for short) under it. This is covered more in the next section.
+You'll probably notice this has an '**Access Control List**' under it. This is covered more in the next section.
 
 If you're an OP or have `lwc.admin`, you'll usually see something like this. (The extra info is just incase! It's never all that useful in practice.)
 
 <center> [[http://puu.sh/I4XZ.png]] </center>
 
-# Private protections - ACLs
+<br><br>
 
-Private protections can have various 'ACLs', or who exactly can access the protection. The owner is considered just that - the owner - and cannot be removed from the protection, only by using `/cremove` on it.
+# Edit Access For Other Players
 
-You can add (and remove) ACLs from a protection both when creating it and after you create it. If you wanted to add your friends at the same time you used `/cprivate` you'd use something like: `/cprivate player1 player2 ..` and then hit your protection. You'll get something like:
+Private protections can have various Protection Exceptions to define who exactly can access the protection. The owner is considered just that - the owner - and cannot be removed from the protection, only by using `/cremove` on it.
+
+You can add (and remove) the access from a protection both when creating it and after you modify it. If you wanted to add your friends at the same time you used `/cprivate` you'd use something like: `/cprivate player1 player2 ..` and then hit your protection. You'll get something like:
 
 <center> [[http://puu.sh/I51n.png]] </center>
 
-Adding ACLs afterwards is done with `/cmodify`
+<br><br>
 
-<center> [[http://puu.sh/I51T.png]] -> [[http://puu.sh/I521.png]] </center>
+Adding player access afterwards is done with `/cmodify`.
 
-Removing ACLs / players from a protection is as easy as prepending `-`
+<center> [[http://puu.sh/I51T.png]] </center><br>
+<center> [[http://puu.sh/I521.png]] </center>
 
-<center> [[http://puu.sh/I53i.png]] -> [[http://puu.sh/I53m.png]] </center>
+<br><br>
 
-And finally, entire permission groups (defined in your perms plugin) can be granted to a protection by prepending g:
+Removing player access from a protection is as easy as prepending `-`.
 
-<center> [[http://puu.sh/I53Z.png]] -> [[http://puu.sh/I549.png]] </center>
+<center> [[http://puu.sh/I53i.png]] </center><br>
+<center> [[http://puu.sh/I53m.png]] </center>
 
-(You can combine both player and group additions in the same command!)
+<br><br>
 
-(Note: Towny users can grant access to town residents by prepending town: to the town name. example: /cprivate town:Smithtown )
+And finally, entire permission groups (defined in your perms plugin) can be granted to a protection by prepending `g:`. (Or denied by `-g:`.)
 
-### ACL Admins
+<center> [[http://puu.sh/I53Z.png]] </center><br>
+<center> [[http://puu.sh/I549.png]] </center>
 
-You can grant an ACL entity (a player or group) "admin" access to the protection. This means that they can use `/cmodify` (but not `/cremove`) to edit the protection. They will NOT be able to remove the owner (as the owner is outside the bounds of ACL) and thus can only add or remove other players.
+<br><br>
 
-This is done by prepending `@`
+> **Tipp:** You can combine both player and group additions in the same command.
 
-<center> [[http://puu.sh/I55Q.png]] -> [[http://puu.sh/I55z.png]] </center>
+> **Tipp:** Towny users can grant access to town residents by prepending town: to the town name. Example: `/cprivate town:Smithtown`
 
-Additionally, admins will show up in `/cinfo` as an admin.
+<br><br>
+
+You can grant a player to "block protection admin" to also modify access for this block. This means that they can use `/cmodify` (but not `/cremove`) to edit the protection. They will NOT be able to remove the owner and thus can only add or remove other players. This is done by prepending `@`.
+
+<center> [[http://puu.sh/I55Q.png]] </center><br>
+<center> [[http://puu.sh/I55z.png]] </center>
+
+<br><br>
+
+"Block protection admins" will show up in `/cinfo` short as an "admin".
 
 <center> [[http://puu.sh/I56l.png]] </center>
 
-Finally, they can be removed just like any other group/player by prepending `-`
-
-<center> [[http://puu.sh/I56H.png]] -> [[http://puu.sh/I56V.png]] </center>
+<br><br>
 
 # Further reading
 
