@@ -44,16 +44,6 @@ If a player define her own protection, in all types only he is the owner of the 
 
 With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
 
-## Public protection
-
-**Command:** `/lwc -create public`
-
-**Alias:** `/lwc -c public`, `/cpublic`
-
-**Permission:** `lwc.create.public`
-
-**Desc:** Create a public protection: anyone can use a public protection, but no one can unlock it except for the owner.
-
 ## Password protection
 
 **Command:** `/lwc -create password <password>`
@@ -63,6 +53,16 @@ With the optional exception you add some protection exception for specific playe
 **Permission:** `lwc.create.password`
 
 **Desc:** Create a password protection: every time you log in you need to unlock the block with `/cunlock` and the password. Anyone who knows the password can access the protection.
+
+## Public protection
+
+**Command:** `/lwc -create public`
+
+**Alias:** `/lwc -c public`, `/cpublic`
+
+**Permission:** `lwc.create.public`
+
+**Desc:** Create a public protection: anyone can use a public protection, but no one can unlock it except for the owner.
 
 ## Donation protection
 
