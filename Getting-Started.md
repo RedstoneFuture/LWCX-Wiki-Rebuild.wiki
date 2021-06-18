@@ -1,6 +1,6 @@
 Most players will only need to know the basic functions of LWC. That is, **protecting blocks** and **managing said protections**.
 
-# protection types for all situations
+# Protection types for all situations
 
 LWC have different protection types with her individual access rules. If you define your own protection, in all types only you are the owner of the block and only you (and the server staff) can change the protection type. You're also able to define the access for other peoples, like her friends, with a simple command (more info below).
 
