@@ -62,6 +62,8 @@ This flag sets the hopper behavior when they're built to **insert items** from p
 
 - **Command:** `/lwc flag hopperin <"true" or "false">` or `/chopperin <"true" or "false">`
 
+![Hopperin_Flag](https://user-images.githubusercontent.com/4140635/123524522-37ee4780-d6cb-11eb-9c81-d5f1516a43e1.gif)
+
 ## Hopperout
 
 This flag sets the hopper behavior when they're built to **extract items** from protected inventory blocks, such as chests.
@@ -70,7 +72,7 @@ This flag sets the hopper behavior when they're built to **extract items** from 
 
 - **Command:** `/lwc flag hopperout <"true" or "false">` or `/chopperout <"true" or "false">`
 
-![Hopperout_Flag](https://user-images.githubusercontent.com/4140635/123523561-8cda8f80-d6c4-11eb-8614-252f91d2dcda.gif)
+![Hopperout_Flag](https://user-images.githubusercontent.com/4140635/123524531-3cb2fb80-d6cb-11eb-840a-c47207906097.gif)
 
 # Exemption
 
