@@ -62,7 +62,7 @@ This flag sets the hopper behavior when they're built to **insert items** from p
 
 - **Command:** `/lwc flag hopperin <"true" or "false">` or `/chopperin <"true" or "false">`
 
-![Hopperin_Flag](https://user-images.githubusercontent.com/4140635/123524522-37ee4780-d6cb-11eb-9c81-d5f1516a43e1.gif)
+![Hopperin_Flag](https://user-images.githubusercontent.com/4140635/123524948-cb287c80-d6cd-11eb-981b-0407d7130da0.gif)
 
 ## Hopperout
 
