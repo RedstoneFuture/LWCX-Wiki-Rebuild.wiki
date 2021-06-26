@@ -39,6 +39,8 @@ By default, protected block get also destroy with explosions. With this flag you
 
 # Hopper flags
 
+> **Note:** The option `disable-move-event` in the `paper.yml` must be set to "false". In some situations these paper option can be help to improve the performance and decrease lags by hopper actions. But the LWC hopper flags need this event to work.
+
 ## Hopper
 
 By default, hoppers can not interact with protections to prevent griefing. The default behavior you can configurate in the `core.yml`:
