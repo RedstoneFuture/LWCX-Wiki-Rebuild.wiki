@@ -64,7 +64,7 @@ This flag sets the hopper behavior when they're built to **insert items** from p
 
 - **Command:** `/lwc flag hopperin <"true" or "false">` or `/chopperin <"true" or "false">`
 
-![Hopperin_Flag](https://user-images.githubusercontent.com/4140635/123524948-cb287c80-d6cd-11eb-981b-0407d7130da0.gif)
+![Hopperin_Flag](https://user-images.githubusercontent.com/4140635/123527065-b8697400-d6dc-11eb-86ab-dc812356dc24.gif)
 
 ## Hopperout
 
@@ -74,7 +74,7 @@ This flag sets the hopper behavior when they're built to **extract items** from 
 
 - **Command:** `/lwc flag hopperout <"true" or "false">` or `/chopperout <"true" or "false">`
 
-![Hopperout_Flag](https://user-images.githubusercontent.com/4140635/123524531-3cb2fb80-d6cb-11eb-840a-c47207906097.gif)
+![Hopperout_Flag](https://user-images.githubusercontent.com/4140635/123527066-bc959180-d6dc-11eb-86c8-260d3b2d9d60.gif)
 
 # Exemption
 
