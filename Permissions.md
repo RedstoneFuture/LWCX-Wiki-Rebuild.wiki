@@ -1,4 +1,4 @@
-> **Note:** All modern permission plugins support wildcard permissions. Some wildcard permissions are defined in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) manually, so if you have permission priorisation problems wth grouped or whildcard permissions, check this file at first to validate the prio based of child permission and the default value.
+> **Note:** All modern permission plugins support wildcard permissions. Some wildcard permissions are defined in the [plugin.yml](https://github.com/pop4959/LWCX/blob/master/src/plugin.yml) manually, so if you have permission priorisation problems wth grouped or wildcard permissions, check this file at first to validate the prio based of child permission and the default value.
 
 # Basic Permissions
 
@@ -23,7 +23,7 @@
 | Donation protection | `lwc.create.donation` | false |
 | Display protection | `lwc.create.display` | false |
 
-**`lwc.create`:** Gives you access to create every protection type. (Default: `false`)
+**`lwc.create`:** Gives you access to create every protection type. Alternative, the normal wildcard permission `lwc.create.*` will also work. (Default: `false`)
 
 ## Autoprotect
 
