@@ -23,6 +23,8 @@
 | Donation protection | `lwc.create.donation` | false |
 | Display protection | `lwc.create.display` | false |
 
+**`lwc.create`:** Gives you access to create every protection type. (Default: `false`)
+
 ## Autoprotect
 
 **Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks)
