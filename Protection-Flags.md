@@ -70,6 +70,8 @@ This flag sets the hopper behavior when they're built to **extract items** from 
 
 - **Command:** `/lwc flag hopperout <"true" or "false">` or `/chopperout <"true" or "false">`
 
+![Hopperout_Flag](https://user-images.githubusercontent.com/4140635/123523561-8cda8f80-d6c4-11eb-8614-252f91d2dcda.gif)
+
 # Exemption
 
 - **Permission:** `lwc.flag.exemption`
