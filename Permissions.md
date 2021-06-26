@@ -41,7 +41,9 @@
 | Redstone flag | `lwc.flag.redstone` | false |
 | Auto Close flag | `lwc.flag.autoclose` | false |
 | Allow Explosions flag | `lwc.flag.allowexplosions` | false |
-| Hopper, Hopperin and Hopperout flag | `lwc.flag.hopper` | false |
+| Hopper flag | `lwc.flag.hopper` | false |
+| Hopperin flag | `lwc.flag.hopperin` | false |
+| Hopperout flag | `lwc.flag.hopperout` | false |
 | Exemption flag | `lwc.flag.exemption` | false |
 
 **`lwc.allflags`:** Gives you access to every usable flag. (Default: `false`)
