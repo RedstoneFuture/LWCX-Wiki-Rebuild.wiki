@@ -131,13 +131,23 @@ You can add more than one user and/or group per command.
 
 # Remove
 
+**Permission:** `lwc.remove`
+
+## Remove Protection
+
 **Command:** `/lwc -remove protection`
 
 **Alias:** `/lwc -r protection`, `/unlock`, `/cremove`
 
-**Permission:** `lwc.remove`
-
 **Desc:** Removes protection from a block no matter the type of protection there had.
+
+## Remove Player Modes
+
+**Command:** `/lwc -remove modes`
+
+**Alias:** `/lwc -r modes`
+
+**Desc:** Removes all player modes from you.
 
 # Admin Commands
 - **`/lwc admin view`** - View a protected inventory as if you were standing beside it using the protection's ID
