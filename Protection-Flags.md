@@ -35,7 +35,7 @@ By default, protected block get also destroy with explosions. With this flag you
 
 - **Permission:** `lwc.flag.allowexplosions`
 
-![Allowexplosions_Flag](https://user-images.githubusercontent.com/4140635/123525527-a1715480-d6d1-11eb-94f9-ac676d7971b8.gif)
+![Allowexplosions_Flag](https://user-images.githubusercontent.com/4140635/123526623-71c64a80-d6d9-11eb-8191-55f6ae2b7e18.gif)
 
 # Hopper flags
 
