@@ -39,8 +39,6 @@ By default, protected block get also destroy with explosions. With this flag you
 
 # Hopper flags
 
-- **Permission:** `lwc.flag.hopper`
-
 ## Hopper
 
 By default, hoppers can not interact with protections to prevent griefing. The default behavior you can configurate in the `core.yml`:
@@ -56,6 +54,8 @@ This flag sets the hopper behavior when they're built to **insert / extract item
 
 - **Command:** `/lwc flag hopper <"true" or "false">` or `/chopper <"true" or "false">`
 
+- **Permission:** `lwc.flag.hopper`
+
 ## Hopperin
 
 This flag sets the hopper behavior when they're built to **insert items** from protected inventory blocks, such as chests.
@@ -63,6 +63,8 @@ This flag sets the hopper behavior when they're built to **insert items** from p
 > **Note:** This flag is a child of the "Hopper" flag. Activate the behavior with a activation by one of them. Deactivate the behavior with a deactivation of the "Hopper" AND the "Hopperin" flag.
 
 - **Command:** `/lwc flag hopperin <"true" or "false">` or `/chopperin <"true" or "false">`
+
+- **Permission:** `lwc.flag.hopperin`
 
 ![Hopperin_Flag](https://user-images.githubusercontent.com/4140635/123527065-b8697400-d6dc-11eb-86ab-dc812356dc24.gif)
 
@@ -73,6 +75,8 @@ This flag sets the hopper behavior when they're built to **extract items** from 
 > **Note:** This flag is a child of the "Hopper" flag. Activate the behavior with a activation by one of them. Deactivate the behavior with a deactivation of the "Hopper" AND the "Hopperout" flag.
 
 - **Command:** `/lwc flag hopperout <"true" or "false">` or `/chopperout <"true" or "false">`
+
+- **Permission:** `lwc.flag.hopperout`
 
 ![Hopperout_Flag](https://user-images.githubusercontent.com/4140635/123527066-bc959180-d6dc-11eb-86c8-260d3b2d9d60.gif)
 
