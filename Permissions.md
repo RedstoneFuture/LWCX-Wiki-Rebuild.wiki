@@ -46,7 +46,7 @@
 | Hopperout flag | `lwc.flag.hopperout` | false |
 | Exemption flag | `lwc.flag.exemption` | false |
 
-**`lwc.allflags`:** Gives you access to every usable flag. (Default: `false`)
+**`lwc.allflags`:** Gives you access to every usable flag. Alternative, the normal wildcard permission `lwc.flag.*` will also work. (Default: `false`)
 
 ## Basic Permission Pack
 
@@ -79,7 +79,7 @@ For example, with this permission set, you cannot open even unprotected chests (
 | Nospam mode | `lwc.mode.nospam` | false |
 | Droptransfer mode | `lwc.mode.droptransfer` | false |
 
-**`lwc.allmodes`:** Gives you access to every usable mode, provided they are already disabled in the `core.yml`. (Default: `false`)
+**`lwc.allmodes`:** Gives you access to every usable mode, provided they are already disabled in the `core.yml`. Alternative, the normal wildcard permission `lwc.mode.*` will also work. (Default: `false`)
 
 # Staff Permissions
 
