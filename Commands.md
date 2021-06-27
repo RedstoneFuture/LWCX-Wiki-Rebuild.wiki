@@ -157,8 +157,9 @@ You can add more than one user and/or group per command.
 - **`/lwc admin forceowner`** - Change the owner of a protection
 - **`/lwc admin forceownerall`** - Change the owner of all of a player's protections
 - **`/lwc admin remove <ID>`** - Remove a protection by using it's ID [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#protection-id-remove)
+- **`/lwc admin cleanup`** - Attempt to cleanup the database [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#cleanup)
+- **`/lwc admin expire`** - Delete protections without interaction for a period of time [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#expire-delete)
 - **`/lwc admin purge <Player>`** - Remove all protections by a player [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#purge)
-- **`/lwc admin cleanup`** - Attempt to cleanup the database
 - **`/lwc admin version`** - View the loaded LWC version and the latest available
 - **`/lwc admin update`** - Update to the latest version of LWC
 - **`/lwc admin report`** - View the LWC performance report
