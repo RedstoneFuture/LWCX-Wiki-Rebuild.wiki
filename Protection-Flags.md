@@ -2,7 +2,7 @@ LWC has multiple protection flags which enhance similar block protections in ver
 
 # Magnet
 
-Chests and other blocks with inventories can become magnetized to allow them to suck in items from around them. This flag can be configured and also disabled by editing the `magnet.yml`.
+Chests and other blocks with inventories can become magnetized to allow them to suck in items from around them (default radius: 10 blocks). This flag can be configured and also disabled by editing the `magnet.yml`.
 
 This is most useful for automatic farms and "mob traps", where you can collect items without actually picking them up with hoppers or being beside the trap / farm the entire time.
 
