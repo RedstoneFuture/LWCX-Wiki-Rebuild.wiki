@@ -23,9 +23,13 @@ The redstone flag either disables or enables redstone use on the protection.
 
 # Autoclose
 
+This flag allows to auto-close protected doors after a short time. If you have a double door (LWCX open booth, if one's is protected) it's better to set these flag for also booth doors separately.
+
 - **Command:** `/lwc flag autoclose <"true" or "false">` or `/cautoclose <"true" or "false">`
 
 - **Permission:** `lwc.flag.autoclose`
+
+![Autoclose_Flag](https://user-images.githubusercontent.com/4140635/123541434-e387ae00-d744-11eb-9267-be92a321afb2.gif)
 
 # Allowexplosions
 
