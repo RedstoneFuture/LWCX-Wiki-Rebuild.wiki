@@ -32,6 +32,8 @@ All blocks you can protect **with different types with various behaviors** for o
 
 If a player define her own protection, in all types only he is the owner of the block. He and players with a staff permission can change the protection type. It's also able to define the access for other peoples.
 
+> **Note:** If you protect one door of a douple door, LWCX will open both doors together for you. But it's saver to protect booths doors seperately.
+
 ## Private protection
 
 **Command:** `/lwc -create private [exception]`
