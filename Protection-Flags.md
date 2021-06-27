@@ -18,6 +18,10 @@ By default, this flag will disable redstone mechanics on the protections. The de
 
 ```yml
 protections:
+    # If true, the default behaviour will be to BLOCK redstone to protections, and /credstone on (Protection Flag)
+    # will ALLOW redstone to the protection
+    # If false, the default behaviour will be to ALLOW redstone to protections, and /credstone on will
+    # BLOCK redstone to the protection
     denyRedstone: false
 ```
 
@@ -57,6 +61,8 @@ By default, hoppers can not interact with protections to prevent griefing. The d
 
 ```yml
 protections:
+    # If true, hoppers will by blocked by DEFAULT and /chopper on will enable hopper use on them
+    # If false, hoppers will be enabled by DEFAULT and /chopper on will disable hopper use on them
     denyHoppers: true
 ```
 
