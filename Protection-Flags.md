@@ -2,13 +2,19 @@ LWC has multiple protection flags which enhance similar block protections in ver
 
 # Magnet
 
+Chests and other blocks with inventories can become magnetized to allow them to suck in items from around them. This flag can be configured and also disabled by editing the `magnet.yml`.
+
+This is most useful for automatic farms and "mob traps", where you can collect items without actually picking them up with hoppers or being beside the trap / farm the entire time.
+
 - **Command:** `/lwc flag magnet <"true" or "false">` or `/cmagnet <"true" or "false">`
 
 - **Permission:** `lwc.flag.magnet`
 
+![Magnet_Flag](https://user-images.githubusercontent.com/4140635/123544872-b0014f80-d755-11eb-9c97-898f03812cb8.gif)
+
 # Redstone
 
-By default this flag will disable redstone mechanics on the protections. The default behavior you can configurate in the `core.yml`:
+By default, this flag will disable redstone mechanics on the protections. The default behavior you can configurate in the `core.yml`:
 
 ```yml
 protections:
