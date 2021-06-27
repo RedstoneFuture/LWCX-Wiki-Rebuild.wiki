@@ -18,7 +18,7 @@ By default, this flag will disable redstone mechanics on the protections. The de
 
 ```yml
 protections:
-    denyRedstone: true
+    denyRedstone: false
 ```
 
 The redstone flag either disables or enables redstone use on the protection.
