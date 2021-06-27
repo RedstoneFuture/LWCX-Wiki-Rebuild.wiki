@@ -32,7 +32,7 @@ All blocks you can protect **with different types with various behaviors** for o
 
 If a player define her own protection, in all types only he is the owner of the block. He and players with a staff permission can change the protection type. It's also able to define the access for other peoples.
 
-> **Note:** If you protect a iron door / iron trapdoors you can open it with right click too. By defaut, if you protect one door of a douple door (not dependent on the protection type), LWC will open both doors together for you. But it's saver to protect booths doors seperately. The behavior of doors / trapdoors you can configure in the `doors.yml`.
+> **Note:** If you protect a iron door / iron trapdoor (not dependent on the protection type) you can open and close it with right click too. By defaut, if you protect one door of a douple door, LWC will open both doors together for you. But it's saver to protect booths doors seperately. The behavior of doors / trapdoors you can configure in the `doors.yml`.
 
 ## Private protection
 
