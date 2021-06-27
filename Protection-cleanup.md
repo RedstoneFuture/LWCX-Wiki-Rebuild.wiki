@@ -2,6 +2,10 @@ Every so often you will accumulate a lot of protections. Most of the time, a lot
 
 > **Tipp:** To exempt blocks from Protection cleanup actions, activate the [Exemption Protection Flag](https://github.com/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags#exemption) for this block.
 
+# Protection-ID Remove
+
+Remove a protection by using the ID with `/lwc admin remove <ID>`.
+
 # Cleanup
 
 You can cleanup any protections that do not physically exist anymore by typing `/lwc admin cleanup`. This removes any protections in mid air that do not have a block to actually protect at the coordinate. This command can be run often without any harm being done to existing proper protections.
@@ -9,10 +13,6 @@ You can cleanup any protections that do not physically exist anymore by typing `
 # Expire Delete
 
 You can also delete protections that have not been opened / accessed for a period of time. You can do this by typing `/lwc admin expire <time period>`. An example would be, `/lwc admin expire 1 month`. This would delete ALL protections that have not been opened / accessed after 1 month.
-
-# Protection-ID Remove
-
-Remove a protection by using the ID with `/lwc admin remove <ID>`.
 
 # Purge
 
