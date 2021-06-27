@@ -104,4 +104,6 @@ This flag sets the hopper behavior when they're built to **extract items** from 
 
 # Exemption
 
+This admin flag allows you to exempt the block from [[Protection Cleanups | Protection cleanup]] such as `/lwc admin expire` or `/lwc admin purge`.
+
 - **Permission:** `lwc.flag.exemption`
