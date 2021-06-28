@@ -34,7 +34,7 @@ To use the Droptransfer mode, firstly you must select a target inventory block. 
 
 ## Activate / Deactivate The Droptransfer
 
-With this command you activate and deactivate the mode for you. Using `/cdroptransfer off` will temporarily disable it - you can re-enable it with `/cdroptransfer on` without re-selecting your chest.
+With this command you activate and deactivate the mode for you. After the OFF-command you can re-enable it without re-selecting your chest.
 
 - **Command:** `/lwc mode droptransfer <on | off>` or `/cdroptransfer <on | off>`
 
