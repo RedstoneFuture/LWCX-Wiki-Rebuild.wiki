@@ -4,7 +4,7 @@ Every so often you will accumulate a lot of protections. Most of the time, a lot
 
 # Protection-ID Remove
 
-Remove a protection by using the ID with `/lwc admin remove <ID>`.
+Remove a protection by using the ID with `/lwc admin remove <protection ID>`.
 
 # Cleanup
 
