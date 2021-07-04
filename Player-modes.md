@@ -28,15 +28,9 @@ The Droptransfer mode is similar to the [Magnet Protection Flag](/RedstoneFuture
 
 ## Select A Target Inventory
 
-To use the Droptransfer mode, firstly you must select a target inventory block. In this inventory block the items will drop in them. Logging out will clear your drop transfer target.
+To use the Droptransfer mode, firstly you must select a target inventory block. In this inventory block the items will drop in them. Logging out will clear your drop transfer target. With selecting of the target chest the Droptransfer mode is activated.
 
 - **Command:** `/lwc mode droptransfer select` or `/cdroptransfer select`
-
-## Activate / Deactivate The Droptransfer
-
-With this command you activate and deactivate the mode for you. After the OFF-command you can re-enable it without re-selecting your chest.
-
-- **Command:** `/lwc mode droptransfer <on | off>` or `/cdroptransfer <on | off>`
 
 ## Show Droptransfer Status
 
@@ -45,3 +39,9 @@ With this command you can view the current status of the Droptransfer mode.
 - **Command:** `/lwc mode droptransfer status` or `/cdroptransfer status`
 
 - **Permission:** `lwc.mode.droptransfer`
+
+## Deactivate / Activate The Droptransfer
+
+With selecting of the target chest the Droptransfer mode is activated. With this command you can deactivate and activate the mode for you, without re-selecting your target chest.
+
+- **Command:** `/lwc mode droptransfer <on | off>` or `/cdroptransfer <on | off>`
