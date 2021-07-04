@@ -153,9 +153,9 @@ You can add more than one user and/or group per command.
 
 # Admin Commands
 - **`/lwc admin view <ID>`** - View a protected inventory as if you were standing beside it using the protection's ID.
-- **`/lwc admin find`** - View all protections created by a player
-- **`/lwc admin forceowner`** - Change the owner of a protection
-- **`/lwc admin forceownerall`** - Change the owner of all of a player's protections
+- **`/lwc admin find <player> [page]`** - View all protections created by a player.
+- **`/lwc admin forceowner <new player> [ID]`** - Change the owner of a protection.
+- **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command you have to restart the server to see the protection-owner change.
 - **`/lwc admin remove <ID>`** - Remove a protection by using it's ID [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#protection-id-remove)
 - **`/lwc admin cleanup`** - Attempt to cleanup the database [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#cleanup)
 - **`/lwc admin expire`** - Delete protections without interaction for a period of time [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#expire-delete)
@@ -166,7 +166,7 @@ You can add more than one user and/or group per command.
 - **`/lwc admin convert`** - Convert another plugin's database to LWC
 - **`/lwc admin clear`** - Either removes all protections or all permissions from the protections
 
-> **Tipp:** One way to get the ID of a speficically protection it to use the `/lwc info` command.
+> **Tipp:** One way to get the ID of a speficically protection is to use the `/lwc admin find <player> [page]` or `/lwc info` command.
 
 # Protection Flags
 
