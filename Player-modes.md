@@ -42,6 +42,6 @@ With this command you can view the current status of the Droptransfer mode.
 
 ## Deactivate / Activate The Droptransfer
 
-With selecting of the target chest the Droptransfer mode is activated. With this command you can deactivate and activate the mode for you, without re-selecting your target chest.
+With selecting of the target chest the Droptransfer mode is activated. With this command you can deactivate and activate the mode for you. After the deactivation you down't need to re-select your target chest, if you down't wish it.
 
 - **Command:** `/lwc mode droptransfer <on | off>` or `/cdroptransfer <on | off>`
