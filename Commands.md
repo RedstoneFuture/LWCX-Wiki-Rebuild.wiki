@@ -161,10 +161,10 @@ You can add more than one user and/or group per command.
 - **`/lwc admin expire <time>`** - Delete protections without interaction for a period of time. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#expire-delete)
 - **`/lwc admin purge <player>`** - Remove all protections by a player. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#purge)
 - **`/lwc admin version`** - View the loaded LWC version and - if exist - the latest available.
-- **`/lwc admin update`** - Update to the latest version of LWC
-- **`/lwc admin report`** - View the LWC performance report
-- **`/lwc admin convert`** - Convert another plugin's database to LWC
-- **`/lwc admin clear`** - Either removes all protections or all permissions from the protections
+- **`/lwc admin update`** - Update to the latest version of LWC if it's newer than the installed version.
+- **`/lwc admin report`** - View the LWC performance / analyse report.
+- **`/lwc admin convert`** - Convert another plugin's database to LWC.
+- **`/lwc admin clear`** - Either removes all protections or all permissions from the protections.
 
 > **Tipp:** One way to get the ID of a speficically protection is to use the `/lwc admin find <player> [page]` or `/lwc info` command.
 
