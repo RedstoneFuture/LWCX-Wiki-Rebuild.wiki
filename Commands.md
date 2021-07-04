@@ -152,11 +152,11 @@ You can add more than one user and/or group per command.
 **Desc:** Removes all player modes from you.
 
 # Admin Commands
-- **`/lwc admin view <ID>`** - View a protected inventory as if you were standing beside it using the protection's ID.
+- **`/lwc admin view <protection ID>`** - View a protected inventory as if you were standing beside it using the protection's ID.
 - **`/lwc admin find <player> [page]`** - View all protections created by a player.
-- **`/lwc admin forceowner <new player> [ID]`** - Change the owner of a protection.
+- **`/lwc admin forceowner <new player> [protection ID]`** - Change the owner of a protection.
 - **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command, maybe you have to restart the server to see the protection-owner change.
-- **`/lwc admin remove <ID>`** - Remove a protection by using the protection ID. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#protection-id-remove)
+- **`/lwc admin remove <protection ID>`** - Remove a protection by using the protection ID. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#protection-id-remove)
 - **`/lwc admin cleanup`** - Attempt to cleanup the database. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#cleanup)
 - **`/lwc admin expire <time>`** - Delete protections without interaction for a period of time. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#expire-delete)
 - **`/lwc admin purge <player>`** - Remove all protections by a player. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#purge)
@@ -178,5 +178,5 @@ All about the Player modes found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/P
 
 # History
 
-- **`/lwc history <player name>`** - Search the history
-- **`/lwc details <history id>`** - Display details from "History ID" obtained from `/lwc history`
+- **`/lwc history <player>`** - Search the LWC history.
+- **`/lwc details <history ID>`** - Display details from "History ID" obtained from `/lwc history`.
