@@ -160,7 +160,7 @@ You can add more than one user and/or group per command.
 - **`/lwc admin cleanup`** - Attempt to cleanup the database. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#cleanup)
 - **`/lwc admin expire <time>`** - Delete protections without interaction for a period of time. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#expire-delete)
 - **`/lwc admin purge <player>`** - Remove all protections by a player. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#purge)
-- **`/lwc admin version`** - View the loaded LWC version and the latest available
+- **`/lwc admin version`** - View the loaded LWC version and - if exist - the latest available.
 - **`/lwc admin update`** - Update to the latest version of LWC
 - **`/lwc admin report`** - View the LWC performance report
 - **`/lwc admin convert`** - Convert another plugin's database to LWC
