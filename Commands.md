@@ -166,7 +166,7 @@ You can add more than one user and/or group per command.
 - **`/lwc admin update`** - Update to the latest version of LWC if it's newer than the installed version.
 - **`/lwc admin report`** - View the LWC performance / analyse report.
 - **`/lwc admin convert`** - Convert another plugin's database to LWC.
-- **`/lwc admin clear`** - Either removes all protections or all permissions from the protections.
+- **`/lwc admin clear protections`** - Removes all protections.
 
 > **Tipp:** One way to get the ID of a speficically protection is to use the `/lwc admin find <player> [page]` or `/lwc info` command.
 
