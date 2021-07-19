@@ -153,24 +153,6 @@ You can add more than one user and/or group per command.
 
 **Desc:** Removes all player modes from you.
 
-# Admin Commands
-
-## Basic Commands
-- **`/lwc admin view <protection ID>`** - View a protected inventory using the protection's ID, if you're standing beside it.
-- **`/lwc admin find <player> [page]`** - Get a list with all protections there are created by a player.
-- **`/lwc admin forceowner <new player> [protection ID]`** - Change the owner of a protection.
-- **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command, maybe you have to restart the server to update the protections.
-- **`/lwc admin version`** - View the loaded LWC version and - if exist - the latest available.
-- **`/lwc admin update`** - Update to the latest version of LWC if it's newer than the installed version.
-- **`/lwc admin report`** - View the LWC performance / analyse report.
-- **`/lwc admin convert`** - Convert another plugin's database to LWC.
-
-> **Tipp:** One way to get the ID of a speficically protection is to use the `/lwc admin find <player> [page]` or `/lwc info` command.
-
-## Protection Cleanup
-
-All command to remove / cleanup the protections based on different conditions are described [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup).
-
 # Protection Flags
 
 All about the Protection Flags found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags).
@@ -191,3 +173,21 @@ By default, the history is deactivated in the core.yml. You must activate the hi
 
 - **`/lwc history <player>`** - Search the LWC history.
 - **`/lwc details <history ID>`** - Display details from "History ID" obtained from `/lwc history`.
+
+# Admin Commands
+
+## Basic Commands
+- **`/lwc admin view <protection ID>`** - View a protected inventory using the protection's ID, if you're standing beside it.
+- **`/lwc admin find <player> [page]`** - Get a list with all protections there are created by a player.
+- **`/lwc admin forceowner <new player> [protection ID]`** - Change the owner of a protection.
+- **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command, maybe you have to restart the server to update the protections.
+- **`/lwc admin version`** - View the loaded LWC version and - if exist - the latest available.
+- **`/lwc admin update`** - Update to the latest version of LWC if it's newer than the installed version.
+- **`/lwc admin report`** - View the LWC performance / analyse report.
+- **`/lwc admin convert`** - Convert another plugin's database to LWC.
+
+> **Tipp:** One way to get the ID of a speficically protection is to use the `/lwc admin find <player> [page]` or `/lwc info` command.
+
+## Protection Cleanup
+
+All command to remove / cleanup the protections based on different conditions are described [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup).
