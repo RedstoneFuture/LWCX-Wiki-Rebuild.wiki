@@ -1,4 +1,4 @@
-> **Tipp:** You can set all player modes for you to the default value with `/lwc -remove modes`. [» more infos](https://github.com/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#remove-player-modes)
+> **Tipp:** You can set all player modes for you to the default value with the `/lwc -remove modes` command. [» more infos](https://github.com/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#remove-player-modes)
 
 # Persist mode
 
