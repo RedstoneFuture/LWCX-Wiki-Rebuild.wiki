@@ -25,7 +25,7 @@
 
 **`lwc.create`:** Gives you access to create every protection type. Alternative, the normal wildcard permission `lwc.create.*` will also work. (Default: `false`)
 
-## Autoprotect
+## Autoprotect / Autoregister
 
 **Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks)
 
