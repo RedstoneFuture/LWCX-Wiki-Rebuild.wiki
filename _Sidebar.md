@@ -7,7 +7,7 @@
 - [[Protection Flags]]
 - [[Player modes]]
 #### Commands / Perms / Flags
-- [[Commands and her Permissions | Commands]]
+- [[Commands & Permissions | Commands]]
 - [[Full Permission List | Permissions]]
 #### [[For Developers]]
 #### Customization
