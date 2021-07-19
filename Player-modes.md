@@ -1,3 +1,5 @@
+> **Tipp:** You can set all player modes for you to the default value with `/lwc -remove modes`. [» more infos](https://github.com/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#remove-player-modes)
+
 # Persist mode
 
 Persist allows you to use a single-use command such as `/cprivate` or `/cinfo` multiple times in a row, allowing you to very quickly protect a room of chests, doors or any other block.
