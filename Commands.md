@@ -180,5 +180,13 @@ All about the Player modes found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/P
 
 # History
 
+By default, the history is deactivated in the core.yml. You must activate the history to logging new protections and to get result with the history commands:
+
+```yml
+    # If true, LWC will not log history about protections. If you are using LWC-Economy and this is disabled, you will
+    # NOT receive refunds for purchased protections
+    disableHistory: false
+```
+
 - **`/lwc history <player>`** - Search the LWC history.
 - **`/lwc details <history ID>`** - Display details from "History ID" obtained from `/lwc history`.
