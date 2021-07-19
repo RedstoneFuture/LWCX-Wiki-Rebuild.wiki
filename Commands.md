@@ -154,7 +154,7 @@ You can add more than one user and/or group per command.
 **Desc:** Removes all player modes from you.
 
 # Admin Commands
-- **`/lwc admin view <protection ID>`** - View a protected inventory as if you were standing beside it using the protection's ID.
+- **`/lwc admin view <protection ID>`** - View a protected inventory using the protection's ID, if you're standing beside it.
 - **`/lwc admin find <player> [page]`** - View all protections created by a player.
 - **`/lwc admin forceowner <new player> [protection ID]`** - Change the owner of a protection.
 - **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command, maybe you have to restart the server to see the protection-owner change.
