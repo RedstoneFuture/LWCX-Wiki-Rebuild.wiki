@@ -106,27 +106,35 @@ With the optional exception you add some protection exception for specific playe
 
 # Protection Exception / Access Control List
 
-With some commands you can define various protection exceptions for a block:
+## Positive Access
 
-- `<playername>`: add a player to the block-whitelist
-- `@<player>`: add a player  to the block-whitelist AND give him permissions to manage the exception list of this block (They cannot disable the owner from modifying it.)
-- `-<playername>`: remove an already whitelisted player
-- `g:<group>`: add a group to the block-whitelist
-- `@g:<group>`: add a group to the block-whitelist AND give the group the permissions to manage the exception list of this block (They cannot disable the owner from modifying it.)
-- `-g:<group>`: remove an already whitelisted group
-- `r:<region>`: allow all users there are member or owner of a specifically WorldGuard region (No matter of the block is inside this region or not.)
-- `@r:<region>`: allow all users there are member or owner of a specifically WorldGuard region (No matter of the block is inside this region or not.) AND give these user the permissions to manage the exception list of this block (They cannot disable the owner from modifying it.)
-- `-r:<region>`: remove an already whitelisted WorldGuard condition
+You can add players / groups to a protection, to give him the **access to interact with the block**.
 
-You can add more than one user and/or group per command.
+| Syntax | Description |
+|:---|:---|
+| `<playername>` | Add a player to the block-whitelist. |
+| `g:<group>` | Add a group to the block-whitelist. |
+| `r:<region>` | Allow all users there are member or owner of a specifically [WorldGuard](https://dev.bukkit.org/projects/worldguard) region (No matter of the block is inside this region or not.) This feature must be to activate in the `worldguard.yml` of LWCX to use it. |
 
-**Examples:**
+## Positive Access + Admin Permission
+
+For all listed definitions of positive accesses, with the präfix `@` you can give the player / group additionally **the permission to manage the access list by self** for this block. They cannot disable the owner from modifying it.
+
+For example, with `@g:<group>` you give these group the "protection admin" permissions for the block.
+
+## Negative Access
+
+To **remove players / groups** (no matter the using of `@`) with a negative registration via `-`.
+
+For example, with `-g:<group>` an already whitelisted group.
+
+## More Examples:
 
 - `/cprivate Hidendra g:moderator` - creates a private protection for yourself, the player "_Hidendra_", and the group "_moderator_"
 - `/lwc -c private @pop4959` - creates a private protection for yourself, and the player "_pop4959_", who may also modify the protection
 - `/cmodify g:vip Lola123 -Nick123` - modified an exist protection: add the group "_vip_" and the user "_Lola123_" to the whitelist and remove the already defined player "_Nick123_" from the whitelist too.
 
-> **Note:** The `<region>` condition must be activate in the `worldguard.yml` of LWCX to use it.
+Like you see in the examples, it's possible to attach more than one exception (or negative exception) with a blank as separator.
 
 # Unlock
 
@@ -148,7 +156,7 @@ You can add more than one user and/or group per command.
 
 **Alias:** `/lwc -r protection`, `/unlock`, `/cremove`
 
-**Desc:** Removes protection from a block no matter the type of protection there had.
+**Desc:** Removes protection from a block, no matter the type of protection there had.
 
 ## Remove Player Modes
 
@@ -188,7 +196,7 @@ By default, the history is deactivated in the core.yml. You must activate the hi
 - **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command, maybe you have to restart the server to update the protections.
 - **`/lwc admin version`** - View the loaded LWCX version and - if exist - the latest available.
 - **`/lwc admin update`** - Update to the latest version of LWCX if it's newer than the installed version.
-- **`/lwc admin report`** - View the LWCX performance / analyse report.
+- **`/lwc admin report`** - View the LWCX performance / analyze report.
 - **`/lwc admin cache clear`** - Clear the server cache of LWCX.
 - **`/lwc admin flush`** - Sync the server with the database. Use it after a cache clear.
 - **`/lwc admin convert`** - Convert another plugin's database to LWCX.
