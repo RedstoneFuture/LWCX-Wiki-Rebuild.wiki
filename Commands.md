@@ -198,8 +198,8 @@ By default, the history is deactivated in the core.yml. You must activate the hi
 - **`/lwc admin version`** - View the loaded LWCX version and - if exist - the latest available.
 - **`/lwc admin update`** - Update to the latest version of LWCX if it's newer than the installed version.
 - **`/lwc admin report`** - View the LWCX performance / analyze report.
-- **`/lwc admin cache clear`** - Clear the server cache of LWCX.
-- **`/lwc admin flush`** - Sync the server with the database. Use it after a cache clear.
+- **`/lwc admin flush`** - Save all unsaved data manually. (It's the same flush that happens when you shut down the server.)
+- **`/lwc admin cache clear`** - Clear the server cache of LWCX manually. (Use it after the flush command.)
 - **`/lwc admin convert`** - Convert another plugin's database to LWCX.
 
 > **Tipp:** One way to get the ID of a speficically protection is to use the `/lwc admin find <player> [page]` or `/lwc info` command.
