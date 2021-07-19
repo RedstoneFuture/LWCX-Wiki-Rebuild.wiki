@@ -27,6 +27,8 @@ protections:
 
 The redstone flag either disables or enables redstone use on the protection.
 
+> **Warn:** In the last time, a bugreport about the redstone flag behavior was reported on Github, so the flag can be a little unintuitive at the moment: [#159](https://github.com/pop4959/LWCX/issues/159).
+
 - **Command:** `/lwc flag redstone <"true" or "false">` or `/credstone <"true" or "false">`
 
 - **Permission:** `lwc.flag.redstone`
