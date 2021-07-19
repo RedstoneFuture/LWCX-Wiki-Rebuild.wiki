@@ -134,7 +134,7 @@ For example, with `-g:<group>` you remove the access for an already added group.
 - `/lwc -c private @pop4959` - creates a private protection for yourself, and the player "_pop4959_", who may also modify the protection
 - `/cmodify g:vip Lola123 -Nick123` - modified an exist protection: add the group "_vip_" and the user "_Lola123_" to the whitelist and remove the already defined player "_Nick123_" from the whitelist too.
 
-Like you see in the examples, it's possible to attach more than one exception (or negative exception) with a blank as separator.
+> **Tip:** Like you see in the examples, it's possible to attach more than one exception (or negative exception) with a blank as separator.
 
 # Unlock
 
