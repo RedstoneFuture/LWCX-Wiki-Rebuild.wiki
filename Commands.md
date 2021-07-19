@@ -114,7 +114,8 @@ You can add players / groups to a protection, to give him the **access to intera
 |:---|:---|
 | `<playername>` | Add a player to the block-whitelist. |
 | `g:<group>` | Add a group to the block-whitelist. |
-| `r:<region>` | Allow all users there are member or owner of a specifically [WorldGuard](https://dev.bukkit.org/projects/worldguard) region (No matter of the block is inside this region or not.) This feature must be to activate in the `worldguard.yml` of LWCX to use it. |
+| `r:<region>` | Allow all users there are member or owner of a specifically [WorldGuard](https://dev.bukkit.org/projects/worldguard) region. No matter of the block is inside this region or not. (This feature must be to activate in the `worldguard.yml` of LWCX to use it.) |
+| `t:<town>` | Allow all users there are added in a [Towny](https://www.spigotmc.org/resources/towny-advanced.72694) region. No matter of the block is inside this town or not. |
 
 ## Positive Access + Admin Permission
 
