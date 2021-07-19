@@ -106,7 +106,7 @@ This flag sets the hopper behavior when they're built to **extract items** from 
 
 # Exemption
 
-This admin flag allows you to exempt the block from [[Protection Cleanups | Protection cleanup]] such as `/lwc admin expire` or `/lwc admin purge`.
+This admin flag allows you to exempt the block from the following Protection Cleanup Commands ["Purge by Activity"](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#purge-by-activity), ["Purge by Player"](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#purge-by-player) and ["Purge by Region"](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#purge-by-region).
 
 - **Command:** `/lwc flag exemption <"true" or "false">`, `/lwc flag exempt <"true" or "false">` or `/cexempt <"true" or "false">`
 
