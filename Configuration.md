@@ -169,7 +169,7 @@ Any block listed [in the Spigot Material API](https://hub.spigotmc.org/javadocs/
 = Whether or not to **enable the protection**.
 
 `autoRegister: <protection type>`
-= Whether to **automatically lock the block as it's placed**. Remove this option to disable the auto-register, so it's only possible to protect the block by command.
+= Whether to **automatically lock the block as it's placed**. Remove this option or set it to "false" to disable the auto-register, so it's only possible to protect the block by command.
 
 > **Tip:** The autoprotection behavior can be override with the ["Nolock" player mode](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Player-modes#nolock-mode).
 
