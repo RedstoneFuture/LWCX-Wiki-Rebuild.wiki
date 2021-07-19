@@ -112,7 +112,11 @@ With some commands you can define various protection exceptions for a block:
 - `@<player>`: add a player  to the block-whitelist AND give him permissions to manage the exception list of this block (They cannot disable the owner from modifying it.)
 - `-<playername>`: remove an already whitelisted player
 - `g:<group>`: add a group to the block-whitelist
+- `@g:<group>`: add a group to the block-whitelist AND give the group the permissions to manage the exception list of this block (They cannot disable the owner from modifying it.)
 - `-g:<group>`: remove an already whitelisted group
+- `r:<region>`: allow all users there are member or owner of a specifically WorldGuard region (No matter of the block is inside this region or not.)
+- `@r:<region>`: allow all users there are member or owner of a specifically WorldGuard region (No matter of the block is inside this region or not.) AND give these user the permissions to manage the exception list of this block (They cannot disable the owner from modifying it.)
+- `-r:<region>`: remove an already whitelisted WorldGuard condition
 
 You can add more than one user and/or group per command.
 
@@ -121,6 +125,8 @@ You can add more than one user and/or group per command.
 - `/cprivate Hidendra g:moderator` - creates a private protection for yourself, the player "_Hidendra_", and the group "_moderator_"
 - `/lwc -c private @pop4959` - creates a private protection for yourself, and the player "_pop4959_", who may also modify the protection
 - `/cmodify g:vip Lola123 -Nick123` - modified an exist protection: add the group "_vip_" and the user "_Lola123_" to the whitelist and remove the already defined player "_Nick123_" from the whitelist too.
+
+> **Note:** The `<region>` condition must be activate in the `worldguard.yml` of LWCX to use it.
 
 # Unlock
 
