@@ -154,21 +154,22 @@ You can add more than one user and/or group per command.
 **Desc:** Removes all player modes from you.
 
 # Admin Commands
+
+## Basic Commands
 - **`/lwc admin view <protection ID>`** - View a protected inventory using the protection's ID, if you're standing beside it.
 - **`/lwc admin find <player> [page]`** - Get a list with all protections there are created by a player.
 - **`/lwc admin forceowner <new player> [protection ID]`** - Change the owner of a protection.
 - **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command, maybe you have to restart the server to update the protections.
-- **`/lwc admin remove <protection ID>`** - Remove a protection by using the protection ID. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#protection-id-remove)
-- **`/lwc admin cleanup`** - Attempt to cleanup the database. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#cleanup)
-- **`/lwc admin expire <time>`** - Delete protections without interaction for a period of time. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#expire-delete)
-- **`/lwc admin purge <player>`** - Remove all protections by a player. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#purge)
 - **`/lwc admin version`** - View the loaded LWC version and - if exist - the latest available.
 - **`/lwc admin update`** - Update to the latest version of LWC if it's newer than the installed version.
 - **`/lwc admin report`** - View the LWC performance / analyse report.
 - **`/lwc admin convert`** - Convert another plugin's database to LWC.
-- **`/lwc admin clear protections`** - Removes all protections.
 
 > **Tipp:** One way to get the ID of a speficically protection is to use the `/lwc admin find <player> [page]` or `/lwc info` command.
+
+## Protection Cleanup
+
+All command to remove / cleanup the protections based on different conditions are described [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup).
 
 # Protection Flags
 
