@@ -8,7 +8,7 @@ Persist allows you to use a single-use command such as `/cprivate` or `/cinfo` m
 
 # Nolock mode
 
-This mode will override the auto protection: if you activate it, all placed must be manually protected, unless the ["autoprotect" option](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Permissions#autoprotect) in the `core.yml` for this block.
+This mode will override the auto protection: if you activate it, all placed must be manually protected, unless the ["autoprotect" option](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Permissions#autoprotect--autoregister) in the `core.yml` for this block.
 
 - **Command:** `/lwc mode nolock` or `/cnolock` (first time for the activation and a second time to deactivate it = toggle)
 
