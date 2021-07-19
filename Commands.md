@@ -111,9 +111,8 @@ With some commands you can define various protection exceptions for a block:
 - `<playername>`: add a player to the block-whitelist
 - `@<player>`: add a player  to the block-whitelist AND give him permissions to manage the exception list of this block (They cannot disable the owner from modifying it.)
 - `-<playername>`: remove an already whitelisted player
-- `<group>`: add a group to the block-whitelist
-- `@<group>`: add a group to the block-whitelist AND give the group the permissions to manage the exception list of this block (They cannot disable the owner from modifying it.)
-- `-<group>`: remove an already whitelisted group
+- `g:<group>`: add a group to the block-whitelist
+- `-g:<group>`: remove an already whitelisted group
 
 You can add more than one user and/or group per command.
 
