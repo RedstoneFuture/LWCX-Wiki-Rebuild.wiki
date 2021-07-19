@@ -171,7 +171,7 @@ By default, the history is deactivated in the core.yml. You must activate the hi
     disableHistory: false
 ```
 
-- **`/lwc history <player>`** - Search the LWC history.
+- **`/lwc history <player>`** - Search the LWCX history.
 - **`/lwc details <history ID>`** - Display details from "History ID" obtained from `/lwc history`.
 
 # Admin Commands
@@ -181,10 +181,11 @@ By default, the history is deactivated in the core.yml. You must activate the hi
 - **`/lwc admin find <player> [page]`** - Get a list with all protections there are created by a player.
 - **`/lwc admin forceowner <new player> [protection ID]`** - Change the owner of a protection.
 - **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command, maybe you have to restart the server to update the protections.
-- **`/lwc admin version`** - View the loaded LWC version and - if exist - the latest available.
-- **`/lwc admin update`** - Update to the latest version of LWC if it's newer than the installed version.
-- **`/lwc admin report`** - View the LWC performance / analyse report.
-- **`/lwc admin convert`** - Convert another plugin's database to LWC.
+- **`/lwc admin version`** - View the loaded LWCX version and - if exist - the latest available.
+- **`/lwc admin update`** - Update to the latest version of LWCX if it's newer than the installed version.
+- **`/lwc admin report`** - View the LWCX performance / analyse report.
+- **`/lwc admin cache clear`** - Clear the server cache of LWCX.
+- **`/lwc admin convert`** - Convert another plugin's database to LWCX.
 
 > **Tipp:** One way to get the ID of a speficically protection is to use the `/lwc admin find <player> [page]` or `/lwc info` command.
 
