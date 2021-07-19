@@ -155,9 +155,9 @@ You can add more than one user and/or group per command.
 
 # Admin Commands
 - **`/lwc admin view <protection ID>`** - View a protected inventory using the protection's ID, if you're standing beside it.
-- **`/lwc admin find <player> [page]`** - View all protections created by a player.
+- **`/lwc admin find <player> [page]`** - Get a list with all protections there are created by a player.
 - **`/lwc admin forceowner <new player> [protection ID]`** - Change the owner of a protection.
-- **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command, maybe you have to restart the server to see the protection-owner change.
+- **`/lwc admin forceownerall <old player> <new player>`** - Change the owner of all of a player's protections. After these command, maybe you have to restart the server to update the protections.
 - **`/lwc admin remove <protection ID>`** - Remove a protection by using the protection ID. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#protection-id-remove)
 - **`/lwc admin cleanup`** - Attempt to cleanup the database. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#cleanup)
 - **`/lwc admin expire <time>`** - Delete protections without interaction for a period of time. [» more infos](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-cleanup#expire-delete)
