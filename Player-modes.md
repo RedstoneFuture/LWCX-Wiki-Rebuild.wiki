@@ -16,7 +16,7 @@ This mode will override the auto protection: if you activate it, all placed must
 
 # Nospam mode
 
-By default, if a player place a block and the ["autoprotect" option](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Permissions#autoprotect) for this block is activated in the `core.yml`, he gets a message about this new protection. This may mass in the chat, so these messages are deactivatable with this mode.
+By default, if a player place a block and the ["autoprotect" option](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Permissions#autoprotect--autoregister) for this block is activated in the `core.yml`, he gets a message about this new protection. This may mass in the chat, so these messages are deactivatable with this mode.
 
 - **Command:** `/lwc mode cnospam` or `/nospam` (first time for the activation and a second time to deactivate it = toggle)
 
