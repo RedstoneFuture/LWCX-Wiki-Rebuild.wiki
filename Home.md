@@ -8,6 +8,10 @@ LWCX supports **CraftBukkit, Spigot, and PaperMC servers** and works basically f
 
 **Contributors:** Hidendra, pop4959, Me_Goes_Rawr | [LWC Github - Contributors](https://github.com/Hidendra/LWC/graphs/contributors) | [LWCX Github - Contributors](https://github.com/pop4959/LWCX/graphs/contributors)
 
+**Add-ons:**
+- [LWCX Economy](https://www.spigotmc.org/resources/lwcx-economy-plugin.45704)
+- [LWCKeys](https://www.spigotmc.org/resources/lwckeys.46378)
+- [LWC Trust](https://www.spigotmc.org/resources/lwc-trust.75580)
 
 ***
 
