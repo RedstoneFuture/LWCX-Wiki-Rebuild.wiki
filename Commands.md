@@ -126,7 +126,7 @@ For example, with `@g:<group>` you give these group the "protection admin" permi
 
 To **remove players / groups** (no matter the using of `@`) with a negative registration via `-`.
 
-For example, with `-g:<group>` an already whitelisted group.
+For example, with `-g:<group>` you remove the access for an already added group.
 
 ## More Examples:
 
