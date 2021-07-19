@@ -26,8 +26,6 @@ To exempt blocks from this action, activate the admin protection flag ["Exemptio
 
 Remove all exists protections in a [WorldGuard](https://dev.bukkit.org/projects/worldguard) region with `/lwc admin purgeregion <WorldGuard region> [world]`.
 
-To exempt blocks from this action, activate the admin protection flag ["Exemption"](https://github.com/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags#exemption) for this block.
-
 # Nonexistent Blocks Cleanup
 
 You can cleanup any protections that do not physically exist anymore by typing `/lwc admin cleanup`. This removes any protections in mid air that do not have a block to actually protect at the coordinate. This command can be run often without any harm being done to existing proper protections.
