@@ -14,10 +14,10 @@ You can cleanup any protections that do not physically exist anymore by typing `
 
 You can also delete protections that have not been opened / accessed for a period of time. You can do this by typing `/lwc admin expire <time>`. An example would be, `/lwc admin expire 1 month`. This would delete ALL protections that have not been opened / accessed after 1 month.
 
-# Purge
+# Protection Purge by Player
 
 Remove all protections by a player with `/lwc admin purge <player>`.
 
-# Purgeregion
+# Protection Purge by Region
 
 Remove all exists protections in a [WorldGuard](https://dev.bukkit.org/projects/worldguard) region with `/lwc admin purgeregion <WorldGuard region> [world]`.
