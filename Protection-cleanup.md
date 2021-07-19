@@ -17,3 +17,7 @@ You can also delete protections that have not been opened / accessed for a perio
 # Purge
 
 Remove all protections by a player with `/lwc admin purge <player>`.
+
+# Purgeregion
+
+Remove all exists protections in a [WorldGuard](https://dev.bukkit.org/projects/worldguard) region with `/lwc admin purgeregion <WorldGuard region> [world]`.
