@@ -156,7 +156,7 @@ Any block listed [in the Spigot Material API](https://hub.spigotmc.org/javadocs/
 
 **Example:** If a user place a `chest` and have the permission for autoprotect, it will instantly protect as "private".
 
-> **Tip:** The autoprotection behavior can be override with the ["Nolock" player mode](/LWCX-Wiki-Rebuild/wiki/Player-modes#nolock-mode).
+> **Tip:** The autoprotection behavior can be override with the ["Nolock" player mode](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Player-modes#nolock-mode).
 
 ```yml
     blocks:
