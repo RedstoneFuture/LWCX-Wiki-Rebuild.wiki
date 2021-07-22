@@ -20,7 +20,7 @@
 
 In the `core.yml` you can add custom blocks for which you want to enable themanual block protection and optionally activate automatic protection on block placement. The full instruction to the block configuration are found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks). Blocks there aren't listed in this config part can't be protected.
 
-All available blocks can be protected **with varoius methods**. All methods have different ways you and other people can interact with the block.
+All available blocks can be protected **with varoius types**. All types have different ways you and other people can interact with the block.
 
 | Protection | Description | one of the Commands |
 |:---|:---|:---|
@@ -30,7 +30,7 @@ All available blocks can be protected **with varoius methods**. All methods have
 | [Donation](#donation-protection) | Other players can put things into this protection, but won't be able to take anything out. | `/cdonation` |
 | [Display](#display-protection) | The contents of the protection may be viewed by others, but they will not be able to put anything in or take anything out. | `/cdisplay` |
 
-If a player defines a block protection, he is in all methods the only owner of the block. The owner, as well as players with a staff permission can change the protection method and the access for other peoples.
+If a player defines a block protection, he is in all types the only owner of the block. The owner, as well as players with a staff permission can change the protection type and the access for other peoples.
 
 > **Tipp:** You can remove the protection of a block with the `/lwc -remove protection` command. [» more infos](https://github.com/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#remove-protection)
 
