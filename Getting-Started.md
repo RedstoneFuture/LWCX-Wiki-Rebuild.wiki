@@ -16,7 +16,7 @@ LWC have different protection types with her individual access rules. If you def
 
 # Create A New Protection
 
-If the block down't automatically protect privately with the block place, you can protect it with `/cprivate`.
+If the block isn't automatically protected after placing it, you can protect it with `/cprivate`.
 
 <center> [[http://puu.sh/I4BW.png]] </center>
 
