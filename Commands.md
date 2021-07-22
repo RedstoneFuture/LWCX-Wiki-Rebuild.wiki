@@ -25,9 +25,9 @@ All available blocks can be protected **with varoius methods**. All methods have
 | Protection | Description | one of the Commands |
 |:---|:---|:---|
 | [Private](#private-protection) | Only you can access the protection. | `/cprivate` |
-| [Password](#password-protection) | The protection has a set password. You need to enter it each time you log in. This password can be shared with other playerys so they can use the block as well. | `/cpassword <password>` |
-| [Public](#public-protection) | Anyone can access the protection. | `/cpublic` |
-| [Donation](#donation-protection) | Anyone can put things into the protected block, but won't be able to take anything out. | `/cdonation` |
+| [Password](#password-protection) | The protection has a set password. You need to enter it each time you log in. This can of course be shared with other players to open it too. | `/cpassword <password>` |
+| [Public](#public-protection) | Anyone can access the protection, but no one can protect it for themselves. | `/cpublic` |
+| [Donation](#donation-protection) | Other players can put things into this protection, but won't be able to take anything out. | `/cdonation` |
 | [Display](#display-protection) | The contents of the protection may be viewed by others, but they will not be able to put anything in or take anything out. | `/cdisplay` |
 
 If a player defines a block protection, he is in all methods the only owner of the block. The owner, as well as players with a staff permission can change the protection method and the access for other peoples.
