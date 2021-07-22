@@ -1,4 +1,4 @@
-Here you can find the configuration for the many different files in the LWC folder. Be sure not to touch what you're not sure about, and make sure you use spaces, not tabs.
+A list of all the different files in the LWC folder. Make sure you only change values you fully understand!
 
 - [Custom Locales](#custom-locales)
 - [core.yml](#coreyml)
@@ -38,7 +38,7 @@ LWC regularly caches protections locally to prevent the database from being quer
 How many protections are precached on startup. If set to -1, it will use the cacheSize value instead and precache as much as possible
 
 `showNotices: true`
-If true, players will be sent a notice in their chat box when they open a protection they have access to, but not their own unless <showMyNotices> is set to true
+If true, players will be sent a notice in their chat box when they open a protection they have access to, but not their own, unless <showMyNotices> is set to true
 
 `showMyNotices: false`
 If true, players will be sent a notice in their chat box when they open a protection they own.
