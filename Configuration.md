@@ -1,4 +1,4 @@
-A list of all the different files in the LWC folder. Make sure you only change values you fully understand!
+At here the list of all the different files in your LWC folder. Make sure you only change values you fully understand!
 
 - [Custom Locales](#custom-locales)
 - [core.yml](#coreyml)
