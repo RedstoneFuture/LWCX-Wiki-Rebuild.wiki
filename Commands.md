@@ -6,7 +6,7 @@
 
 **Permission:** `lwc.info`
 
-**Desc:** Left click a block to view information about it's protection. For some details you need access to the block.
+**Desc:** Click a block to view information about it's protection. For some details you need access to the block.
 
 # Limits
 
@@ -18,19 +18,19 @@
 
 # Create A protection
 
-In the `core.yml` you can add custom blocks for which you want to enable themanual block protection and optionally activate automatic protection on block placement. The full instruction to the block configuration are found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks). Blocks there aren't listed in this config part can't be protected.
+In the `core.yml` you can add custom blocks for which you want to enable the manual block protection and optionally activate automatic protection on block placement. The full instruction to the block configuration are found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks). Blocks there aren't listed in this config part can't be protected.
 
-All available blocks can be protected **with varoius types**. All types have different ways you and other people can interact with the block.
+All available blocks can be protected **with various protection-types**. All of these types have different interaction restrictions for other people.
 
 | Protection | Description | one of the Commands |
 |:---|:---|:---|
 | [Private](#private-protection) | Only you can access the protection. | `/cprivate` |
-| [Password](#password-protection) | The protection has a set password. You need to enter it each time you log in. This can of course be shared with other players to open it too. | `/cpassword <password>` |
+| [Password](#password-protection) | The protection has a set password. You need to enter it each time you log in. This password can be shared with other players, so they can use the block as well. | `/cpassword <password>` |
 | [Public](#public-protection) | Anyone can access the protection, but no one can protect it for themselves. | `/cpublic` |
-| [Donation](#donation-protection) | Other players can put things into this protection, but won't be able to take anything out. | `/cdonation` |
+| [Donation](#donation-protection) | Anyone can put things into the protected block, but won't be able to take anything out. | `/cdonation` |
 | [Display](#display-protection) | The contents of the protection may be viewed by others, but they will not be able to put anything in or take anything out. | `/cdisplay` |
 
-If a player defines a block protection, he is in all types the only owner of the block. The owner, as well as players with a staff permission can change the protection type and the access for other peoples.
+If a player defines a block protection, he is in all protection types the only owner of the block. The owner, as well as players with a staff permission, can change the protection type and the access for other peoples.
 
 > **Tipp:** You can remove the protection of a block with the `/lwc -remove protection` command. [» more infos](https://github.com/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#remove-protection)
 
@@ -114,12 +114,12 @@ You can add players / groups to a protection, to give him the **access to intera
 |:---|:---|
 | `<playername>` | Add a player to the block-whitelist. |
 | `g:<group>` | Add a group to the block-whitelist. |
-| `region:<region>` or `r:<region>` | Allow all users that are members or owners of a specific [WorldGuard](https://dev.bukkit.org/projects/worldguard) region. No matter of the block is inside this region or not. (This feature must be to activate in the `worldguard.yml` of LWCX.) |
-| `town:<town>` or `t:<town>` | Allow all users that are added in a [Towny](https://www.spigotmc.org/resources/towny-advanced.72694) region. No matter of the block is inside this town or not. |
+| `region:<region>` or `r:<region>` | Allow all users who are members or owners of a specific [WorldGuard](https://dev.bukkit.org/projects/worldguard) region. No matter of the block is inside this region or not. (This feature must be to activate in the `worldguard.yml` of LWCX.) |
+| `town:<town>` or `t:<town>` | Allow all users who are added in a [Towny](https://www.spigotmc.org/resources/towny-advanced.72694) region. No matter of the block is inside this town or not. |
 
 ## Positive Access + Admin Permission
 
-With the präfix `@`in front of the player / group, you can give the player / group additionally **the permission to manage the access list** for this block. They cannot disable the owner from modifying it.
+With the präfix `@` in front of the player / group, you can give the player / group additionally **the permission to manage the access list** for this block. They cannot disable the owner from modifying it.
 
 For example, with `@g:<group>` you give a group the "protection admin" permissions for the block.
 
@@ -177,7 +177,7 @@ All about the Player modes found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/P
 
 # History
 
-By default, the history is deactivated in the core.yml. it must be activated in the history if you awant to log new protections and to get a result with the history commands:
+By default, the history is deactivated in the core.yml. You must activate it, if you want to log new protections and to get result with the history commands:
 
 ```yml
     # If true, LWC will not log history about protections. If you are using LWC-Economy and this is disabled, you will
