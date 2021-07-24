@@ -7,9 +7,9 @@ LWC have different protection types with her individual access rules. If you def
 | Protection | Description | Command |
 |:---|:---|:---|
 | Private | By default, only you can access the protection. (You are able to add players to your protection - more info below). | `/cprivate` |
-| Password | The protection has a set password. You need to enter it each time you log in. This can of course be shared with other players to open it too. | `/cpassword` |
+| Password | The protection has a set password. You need to enter it each time you log in. This password can be shared with other players, so they can use the block as well. | `/cpassword` |
 | Public | Anyone can access the protection, but no one can protect it for themselves. It's mainly useful for community chests that store items for anyone to use (or a chest in a Factions' Faction for any faction member to use). | `/cpublic` |
-| Donation | Other players can put things into this protection, but won't be able to take anything out. This can be good for many purposes, such as collecting items from people, or crowdsourcing materials for a build. | `/cdonation` |
+| Donation | Anyone can put things into the protected block, but won't be able to take anything out. This can be good for many purposes, such as collecting items from people, or crowdsourcing materials for a build. | `/cdonation` |
 | Display | The contents of the protection may be viewed by others, but they will not be able to put anything in or take anything out. It's useful for basic shops, showing off items, reading books in lecterns, and so on. | `/cdisplay` |
 
 > **Note:** Most servers will protect some blocks to 'Private' when you place them. This is the default behaviour in LWC. If you want a password chest and it's already protected, simply use the command `/cremove` and then hit your chest to remove the protection first.
