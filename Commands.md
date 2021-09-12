@@ -46,7 +46,7 @@ If a player defines a block protection, he is in all protection types the only o
 
 **Desc:** Create a private protection: only you are able to access the block.
 
-With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
+With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception--access-control-list)
 
 ## Password protection
 
@@ -78,7 +78,7 @@ With the optional exception you add some protection exception for specific playe
 
 **Desc:** Create a donation protection: anyone can put items inside the protection, but they cannot be taken back out.
 
-With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception)
+With the optional exception you add some protection exception for specific players or groups. [» more infos](#protection-exception--access-control-list)
 
 ## Display protection
 
@@ -90,7 +90,7 @@ With the optional exception you add some protection exception for specific playe
 
 **Desc:** Create a display protection: anyone can view the protection's contents, but cannot modify them.
 
-You can optionally make exceptions for specific players or groups. [» more infos](#protection-exception)
+You can optionally make exceptions for specific players or groups. [» more infos](#protection-exception--access-control-list)
 
 # Modify
 
@@ -102,7 +102,7 @@ You can optionally make exceptions for specific players or groups. [» more info
 
 **Desc:** Modify an existing protection.
 
-You can optionally make exceptions for specific players or groups. [» more infos](#protection-exception)
+You can optionally make exceptions for specific players or groups. [» more infos](#protection-exception--access-control-list)
 
 # Protection Exception / Access Control List
 
