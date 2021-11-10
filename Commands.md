@@ -18,6 +18,10 @@
 
 # Create A protection
 
+**Basic Command:** `/lwc -create`
+
+**Basic Permission:** `lwc.create`
+
 In the `core.yml` you can add custom blocks for which you want to enable the manual block protection and optionally activate automatic protection on block placement. The full instruction to the block configuration are found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Configuration#blocks). Blocks there aren't listed in this config part can't be protected.
 
 All available blocks can be protected **with various protection-types**. All of these types have different interaction restrictions for other people.
