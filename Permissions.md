@@ -15,6 +15,8 @@
 
 **Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#create-a-protection)
 
+**`lwc.create`:** The main permission to create a manually or auto protection. It also gives you access to create every protection type, so you have to use the follow specific permissions to disable it. (Default: `false`)
+
 | Node | Description | Default
 |:---|:---|:---|
 | Private protection | `lwc.create.private` | false |
@@ -22,8 +24,6 @@
 | Password protection | `lwc.create.password` | false |
 | Donation protection | `lwc.create.donation` | false |
 | Display protection | `lwc.create.display` | false |
-
-**`lwc.create`:** Gives you access to create every protection type. Alternative, the normal wildcard permission `lwc.create.*` will also work. (Default: `false`)
 
 ## Autoprotect / Autoregister
 
