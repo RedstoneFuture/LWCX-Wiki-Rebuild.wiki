@@ -15,7 +15,7 @@
 
 **Full tutorial:** [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Commands#create-a-protection)
 
-**`lwc.create`:** The main permission to create a manually or auto protection. It also gives you access to create every protection type, so you have to use the follow specific permissions to disable it. (Default: `true`)
+**`lwc.create`:** The main permission to create a manually or auto protection. It also gives you access to create every protection type, so you have to use the follow specific permissions to disable it. **(Default: `true`)**
 
 | Node | Description | Default
 |:---|:---|:---|
