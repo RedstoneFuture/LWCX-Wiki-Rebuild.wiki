@@ -120,6 +120,7 @@ You can add players / groups to a protection, to give him the **access to intera
 | `g:<group>` | Add a group to the block-whitelist. |
 | `region:<region>` or `r:<region>` | Allow all users who are members or owners of a specific [WorldGuard](https://dev.bukkit.org/projects/worldguard) region. No matter of the block is inside this region or not. (This feature must be to activate in the `worldguard.yml` of LWCX.) |
 | `town:<town>` or `t:<town>` | Allow all users who are added in a [Towny](https://www.spigotmc.org/resources/towny-advanced.72694) region. No matter of the block is inside this town or not. |
+| `faction:<faction>` or `f:<faction>` | Allow all users who are added in a [Factions](https://www.spigotmc.org/resources/factions.1900) region. No matter of the block is inside this faction land or not. |
 
 ## Positive Access + Admin Permission
 
