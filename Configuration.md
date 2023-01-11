@@ -46,10 +46,13 @@ If true, players will be sent a notice in their chat box when they open a protec
 `opIsLWCAdmin: true`
 If true, ops will be considered LWC admins (e.g with a Permissions plugin, considered to have lwc.admin) and thus will have very destructive LWC commands.
 
-`disableHistory: false`
+`disableHistory: true`
 If true, LWC will not log history about protections. If you are using LWC-Economy and this is disabled, you will NOT receive refunds for purchased protections
 
-`groupPrefix: 'group'`
+`factionCheck: false`
+Check, if the region is a faction # TODO
+
+`groupPrefix: group.`
 The permission node prefix that is used to match player groups when no supported permission plugin is found, e.g group.vip matches the player's group as vip
 
 `updateNotifier: true`
@@ -74,6 +77,7 @@ Unused. You can now disable Metrics from the PluginMetrics/config.yml file.
 
 ```yml
 blacklistedBlocks:
+- '166'
 - hopper
 ```
 Blocks that cannot be placed around someone else's protection. This is most useful
@@ -86,6 +90,15 @@ Players that are blocked from destroying any blocks protected by LWC. Mainly use
 
 `useProtectionLimits: true`
 If protections limits will be enabled (defaults to unlimited protections)
+
+`useActionBar: false`
+XXX
+
+`alternativeHopperProtection: false`
+XXX
+
+`useFormattedInfo: true`
+XXX
 
 ## database
 
@@ -118,10 +131,10 @@ The interval between pinging the MySQL server to keep it alive (in seconds)
 `denyRedstone: false`
 Whether or not to prevent redstone from opening doors and stuff. The player can change this behavior with the ["Redstone" protection flag](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags#redstone) if they have the permission.
 
-`denyHoppers: false`
+`denyHoppers: true`
 Whether hoppers will be blocked by default. The player can change this behavior with the ["Hopper", "Hopperin" and "Hopperout" protection flag](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags#hopper-flags) if they have the permission.
 
-`autoRegister: off`
+`autoRegister: false`
 Whether or not to lock a block as soon as it's placed.
 
 `ignoreBlockDestruction: false`
