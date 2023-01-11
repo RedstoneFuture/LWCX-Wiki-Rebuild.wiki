@@ -55,6 +55,9 @@ The permission node prefix that is used to match player groups when no supported
 `updateNotifier: true`
 If you will be notified of LWC updates
 
+`bindMessageCacheSize: 1000`
+Debug option for the message cache
+
 ## optional
 
 `onlyProtectWhenOwnerIsOnline: false`
