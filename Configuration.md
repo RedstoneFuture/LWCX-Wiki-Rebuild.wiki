@@ -214,8 +214,6 @@ Whether or not persist mode is enabled. (Commands will be automatically repeated
 
 # doors.yml
 
-## doors
-
 `enabled: true`
 Enable the opening of Iron Doors when you click on them
 
@@ -233,6 +231,9 @@ The amount of seconds after opening a door for it to close. No effect if openAnd
 TODO
 
 # limitsv2.yml
+
+`limits.showEmpty: true`
+Should empty limits (ie. 0) be displayed
 
 #### Use this if you want to set up limits for how many protections players are allowed to have. Configurable per block, with a default, for everyone, groups, or players.
 
@@ -265,9 +266,7 @@ players:
 
 # magnet.yml
 
-## magnet
-
-`enabled: true`
+`enabled: false`
 Whether or not the magnet should be enabled (Nearby items go to a chest)
 
 `radius: 2`
@@ -275,6 +274,9 @@ The radius around containers that they will suck up
 
 `perSweep: 10`
 How many items to check per sweep (per world). It is HIGHLY UNRECOMMENDED to use a very high value.
+
+`maxPickupDelay: 40`
+The maximum pickup delay of items that may be sucked into a container.
 
 ```yml
     blacklist:
@@ -285,7 +287,8 @@ A blacklist of items that will NOT be picked up. Item names usually work, but be
 
 # worldguard.yml
 
-## worldguard
+`enabled: false`
+Whether or not the WorldGuard integration should be enabled
 
 `allowRegionPermissions: true`
 If true, allow protections to use region-level permissions (i.e., reuse WG region member lists as the block-level ACL)
@@ -309,8 +312,6 @@ Regions that LWC protections SHOULD be allowed in
 Regions that LWC protections should NOT be allowed in
 
 # towny.yml
-
-## towny
 
 `townBorders: false`
 If true, LWC will only allow protections to be created inside of Towns via the Towny plugin
