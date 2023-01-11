@@ -50,7 +50,7 @@ If true, ops will be considered LWC admins (e.g with a Permissions plugin, consi
 If true, LWC will not log history about protections. If you are using LWC-Economy and this is disabled, you will NOT receive refunds for purchased protections
 
 `factionCheck: false`
-Check, if the region is a faction # TODO
+If true, the Faction support will be enabled
 
 `groupPrefix: group.`
 The permission node prefix that is used to match player groups when no supported permission plugin is found, e.g group.vip matches the player's group as vip
