@@ -136,7 +136,7 @@ For example, with `-g:<group>` you remove the access for an already added group.
 
 ## Change Protection Owner
 
-With `owner:<playername>` you are able to transferring the protection ownership. There can only be one block owner. The owner specification itself can of course not be combined with the "@" and the "-" specification.
+With `owner:<playername>` you are able to transferring the protection ownership. There can only be one block owner. The owner specification itself can of course not be combined with the `@` and the `-` specification.
 
 You will lose the owner rights of the protection. Be careful with this command!
 
