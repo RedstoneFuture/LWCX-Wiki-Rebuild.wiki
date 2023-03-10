@@ -222,6 +222,7 @@ By default, the history is deactivated in the core.yml. You must activate it, if
 - **`/lwc admin flush`** - Save all unsaved data manually. (It's the same flush that happens when you shut down the server.)
 - **`/lwc admin cache clear`** - Clear the server cache of LWCX manually. (Use it after the flush command.)
 - **`/lwc admin convert`** - Convert another plugin's database to LWCX.
+- **`/lwc admin reload`** - Reloads the LWCX configurations.
 
 > **Tipp:** One way to get the ID of a speficically protection is to use the `/lwc admin find <player> [page]` or `/lwc info` command.
 
