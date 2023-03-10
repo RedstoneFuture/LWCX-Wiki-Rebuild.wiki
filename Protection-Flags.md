@@ -35,7 +35,7 @@ The redstone flag either disables or enables redstone use on the protection.
 
 # Autoclose
 
-This flag allows to auto-close protected doors / trapdoors after a short time. If you have a double door (by default LWC open booth, if one's is protected) it's better to set these flag for also booth doors separately.
+This flag allows to auto-close protected doors / trapdoors after a short time. If you have a double door (by default LWC open both, if one's is protected) it's better to set these flag for also booth doors separately.
 
 > **Note:** The behavior of doors / trapdoors you can configure in the `doors.yml`.
 
