@@ -106,7 +106,19 @@ You can optionally make exceptions for specific players or groups. [» more info
 
 **Desc:** Modify an existing protection.
 
-You can optionally make exceptions for specific players or groups. [» more infos](#protection-exception--access-control-list)
+You can make exceptions for specific players or groups. [» more infos](#protection-exception--access-control-list)
+
+# Default Value For Block Place
+
+**Command:** `/lwc -default [exception]`
+
+**Alias:** `/cdefault`
+
+**Permission:** `lwc.modify`
+
+**Desc:** Sets the default protection to run on newly placed private chests.
+
+You can make exceptions for specific players or groups. [» more infos](#protection-exception--access-control-list)
 
 # Protection Exception / Access Control List
 
