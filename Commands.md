@@ -172,6 +172,16 @@ For example, with `-g:<group>` you remove the access for an already added group.
 
 **Desc:** Removes all player modes from you.
 
+## Remove All Protections
+
+**Command:** `/lwc -remove allprotections`
+
+**Alias:** `/lwc -r allprotections`
+
+**Permission:** `lwc.removeall`
+
+**Desc:** Removes all own protections.
+
 # Protection Flags
 
 All about the Protection Flags found [here](/RedstoneFuture/LWCX-Wiki-Rebuild/wiki/Protection-Flags).
