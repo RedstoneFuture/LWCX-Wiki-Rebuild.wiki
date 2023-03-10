@@ -182,7 +182,7 @@ You will lose the owner rights of the protection. Be careful with this command!
 
 **Command:** `/lwc -remove allprotections`
 
-**Alias:** `/lwc -r allprotections`
+**Alias:** `/lwc -r allprotections`, `/cremoveall`
 
 **Permission:** `lwc.removeall`
 
