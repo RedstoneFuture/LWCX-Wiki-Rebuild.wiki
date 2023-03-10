@@ -81,10 +81,11 @@ For example, with this permission set, you cannot open even unprotected chests (
 
 **`lwc.allmodes`:** Gives you access to every usable mode, provided they are already disabled in the `core.yml`. Alternative, the normal wildcard permission `lwc.mode.*` will also work. (Default: `false`)
 
-# Staff Permissions
+# Misc / Staff Permissions
 
 | Node | Description | Default
 |:---|:---|:---|
+| remove all protections you own | `lwc.removeall` | true |
 | open anyone's protection but not remove them | `lwc.mod` | false |
 | shows protection notices ¹ | `lwc.shownotices` | op |
 
