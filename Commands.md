@@ -98,7 +98,7 @@ You can optionally make exceptions for specific players or groups. [» more info
 
 # Modify
 
-**Command:** `/lwc -modify [exception]`
+**Command:** `/lwc -modify <exception>`
 
 **Alias:** `/lwc -m`, `/cmodify`
 
@@ -110,7 +110,7 @@ You can make exceptions for specific players or groups. [» more infos](#protect
 
 # Default Value For Block Place
 
-**Command:** `/lwc -default [exception]`
+**Command:** `/lwc -default <exception>`
 
 **Alias:** `/cdefault`
 
@@ -162,7 +162,7 @@ You will lose the owner rights of the protection. Be careful with this command!
 
 # Unlock
 
-**Command:** `/lwc -unlock`
+**Command:** `/lwc -unlock <password>`
 
 **Alias:** `/lwc -u`, `/cunlock`
 
