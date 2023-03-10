@@ -116,7 +116,7 @@ You can make exceptions for specific players or groups. [» more infos](#protect
 
 **Permission:** `lwc.modify`
 
-**Desc:** Some blocks are automatically saved with the placement. Change with this command your default Protection Exception for newly placed blocks if they are automatically protected. Use the '-' argument to reset them.
+**Desc:** Some blocks are automatically saved with the placement. Change with this command your default Protection Exception for newly placed blocks, if they are automatically protected. Use the '-' argument to reset them.
 
 You can make exceptions for specific players or groups. [» more infos](#protection-exception--access-control-list)
 
