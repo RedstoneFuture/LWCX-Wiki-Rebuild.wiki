@@ -122,7 +122,7 @@ You can add players / groups to a protection, to give him the **access to intera
 | `town:<town>` or `t:<town>` | Allow all users who are added in a [Towny](https://www.spigotmc.org/resources/towny-advanced.72694) region. No matter of the block is inside this town or not. |
 | `faction:<faction>` or `f:<faction>` | Allow all users who are added in a [Factions](https://www.spigotmc.org/resources/factions.1900) region. No matter of the block is inside this faction land or not. |
 
-## Positive Access + Admin Permission
+## Positive Access & Adding Protection Manager Role
 
 With the präfix `@` in front of the player / group, you can give the player / group additionally **the permission to manage the access list** for this block. They cannot disable the owner from modifying it.
 
@@ -134,9 +134,11 @@ You can **remove players / groups** (ignoring `@`) by using `-`.
 
 For example, with `-g:<group>` you remove the access for an already added group.
 
-## Change Admin Permission / Setting block owner
+## Change Protection Owner
 
 With `owner:<playername>` you are able to transferring the protection ownership. The negative access specification is not possible here.
+
+You will lose the owner rights of the protection. Be careful with this command!
 
 ## More Examples:
 
