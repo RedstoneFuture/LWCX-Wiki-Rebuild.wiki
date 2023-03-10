@@ -110,13 +110,13 @@ You can make exceptions for specific players or groups. [» more infos](#protect
 
 # Default Value For Block Place
 
-**Command:** `/lwc -default <exception>`
+**Command:** `/lwc -default <exception or '-'>`
 
 **Alias:** `/cdefault`
 
 **Permission:** `lwc.modify`
 
-**Desc:** Sets the default protection to run on newly placed private chests.
+**Desc:** Some blocks are automatically saved with the placement. Change with this command your default Protection Exception for newly placed blocks if they are automatically protected. Use the '-' argument to reset them.
 
 You can make exceptions for specific players or groups. [» more infos](#protection-exception--access-control-list)
 
