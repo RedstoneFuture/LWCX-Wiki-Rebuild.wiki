@@ -20,8 +20,8 @@
 | Node | Description | Default
 |:---|:---|:---|
 | Private protection | `lwc.create.private` | false |
-| Public protection | `lwc.create.public` | false |
 | Password protection | `lwc.create.password` | false |
+| Public protection | `lwc.create.public` | false |
 | Donation protection | `lwc.create.donation` | false |
 | Display protection | `lwc.create.display` | false |
 
