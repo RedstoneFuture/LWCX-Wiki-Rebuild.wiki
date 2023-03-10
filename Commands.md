@@ -134,6 +134,10 @@ You can **remove players / groups** (ignoring `@`) by using `-`.
 
 For example, with `-g:<group>` you remove the access for an already added group.
 
+## Change Admin Permission / Setting block owner
+
+With `owner:<playername>` you are able to transferring the protection ownership. The negative access specification is not possible here.
+
 ## More Examples:
 
 - `/cprivate Hidendra g:moderator` - creates a private protection for yourself, the player "_Hidendra_", and the group "_moderator_".
