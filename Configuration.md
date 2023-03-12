@@ -171,7 +171,7 @@ If true, users will be prevented from removing a protection they own. Only LWC a
 
 In this config part you define the blocks that you want to be able to protect, so blocks there aren't register in this config part can't also protect.
 
-Any block listed [in the Spigot Material API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) can be added here. Entries must match exactly the name on that page, in lowercase. (Keep in mind that the page lists all materials in Minecraft, and not just blocks.)
+Any block listed [in the Spigot Material API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) can be added here. Entries must match exactly the name on that page, in lowercase ( XXX ). (Keep in mind that the page lists all materials in Minecraft, and not just blocks.)
 
 **Example:** If a user place a `chest` and have the permission for autoprotect, it will instantly protect as "private".
 
