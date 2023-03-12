@@ -47,7 +47,7 @@ If `true`, players will be sent a chat notice when they open a protection they h
 If true, players will be sent a chat notice when they open a protection they own.
 
 `opIsLWCAdmin: true`
-If true, operators will be considered LWC admins (e.g with a Permissions plugin, considered to have `lwc.admin`) and thus will have very destructive LWC commands.
+If true, operators will be considered LWC admins (e.g. with a Permissions plugin, considered to have `lwc.admin`) and thus will have very destructive LWC commands.
 
 `disableHistory: true`
 If true, LWC will not log history about protections. If you are using LWC-Economy and this is disabled, you will NOT receive refunds for purchased protections.
@@ -56,7 +56,7 @@ If true, LWC will not log history about protections. If you are using LWC-Econom
 If true, the Faction support will be enabled.
 
 `groupPrefix: group.`
-The permission node prefix that is used to match player groups when no supported permission plugin is found, e.g `group.vip` matches the player's group as VIP.
+The permission node prefix that is used to match player groups when no supported permission plugin is found, e.g. `group.vip` matches the player's group as VIP.
 
 `updateNotifier: true`
 If you will be notified of LWC updates.
@@ -70,29 +70,29 @@ Debug option for the message cache.
 Protections are only active when a player is online. So if a player is offline, anyone can access it. If the player is online, it functions normally.
 
 `onlyProtectWhenOwnerIsOffline: false`
-Protections are only active when a player is offline
+Protections are only active when a player is offline.
 
 `exemptBlocks: []`
-Block IDs to automatically blocks from /lwc admin purge, /lwc admin expire, etc.
+Block IDs to automatically blocks from `/lwc admin purge`, `/lwc admin expire`, etc.
 
 `optOut: false`
-Unused. You can now disable Metrics from the PluginMetrics/config.yml file.
+Unused. You can now disable Metrics from the `PluginMetrics/config.yml` file.
 
 ```yml
 blacklistedBlocks:
 - '166'
 - hopper
 ```
-Blocks that cannot be placed around someone else's protection. This is most useful
+Blocks that cannot be placed around someone else's protection. This is most useful.
 
 ```yml
 blacklistedPlayers:
 - player
 ```
-Players that are blocked from destroying any blocks protected by LWC. Mainly useful for MCPC where mods can remove blocks and try to break the block by sending an event first (e.g turtle)
+Players that are blocked from destroying any blocks protected by LWC. Mainly useful for MCPC where mods can remove blocks and try to break the block by sending an event first (e.g. turtle).
 
 `useProtectionLimits: true`
-If protections limits will be enabled (defaults to unlimited protections)
+If protections limits will be enabled (defaults to unlimited protections).
 
 `useActionBar: false`
 XXX
@@ -106,28 +106,28 @@ XXX
 ## database
 
 `adapter: sqlite`
-The database adapter to use, for example sqlite (default) or mysql
+The database adapter to use, for example `sqlite` (default) or `mysql`.
 
 `path: 'plugins/LWC/lwc.db'`
 This is strictly for SQLite only and should be left alone. When changing to MySQL and this is left intact, LWC will automatically convert your protections from SQLite to MySQL
 
 `host: 'localhost'`
-The MySQL host. You can specify a non-default port (3306) by adding :port, e.g host: 'localhost:3307'
+The MySQL host. You can specify a non-default port (3306) by adding ":<port>", e.g. host: 'localhost:3307'.
 
 `database: 'lwc'`
-The database LWC should use to store data (not necessary for SQLite)
+The database LWC should use to store data (not necessary for SQLite).
 
 `username: ''`
-The username LWC should use to connect to the server with (not necessary for SQLite)
+The username LWC should use to connect to the server with (not necessary for SQLite).
 
 `password: ''`
-The password LWC should use to connect to the server with (not necessary for SQLite)
+The password LWC should use to connect to the server with (not necessary for SQLite).
 
 `prefix: 'lwc_'`
-The prefix for LWC tables. For example, a prefix of 'lwc_' will make the protections table show up as lwc_protections
+The prefix for LWC tables. For example, a prefix of "lwc_" will make the protections table show up as lwc_protections.
 
 `ping_interval: 300`
-The interval between pinging the MySQL server to keep it alive (in seconds)
+The interval between pinging the MySQL server to keep it alive (in seconds).
 
 ## protections
 
@@ -220,21 +220,21 @@ Blocks can also defined with wildcards: a `*` repretent all signs from `a` to `z
         enabled: true
         crossWorld: false
 ```
-Whether or not drop transfer mode is enabled. (Dropped items go to a chest)
+Whether or not drop transfer mode is enabled. (Dropped items go to a chest.)
 
 ```yml
     persist:
         enabled: true
 ```
-Whether or not persist mode is enabled. (Commands will be automatically repeated)
+Whether or not persist mode is enabled. (Commands will be automatically repeated.)
 
 # doors.yml
 
 `enabled: true`
-Enable the opening of Iron Doors when you click on them
+Enable the opening of Iron Doors when you click on them.
 
 `doubleDoors: true`
-If true, double doors will open, presuming they are both protected and you can access both
+If true, double doors will open, presuming they are both protected and you can access both.
 
 `action: toggle`
 Actions: toggle: the door will just open if it's closed, or close if it's opened. Will not auto close, openAndClose: the door will automatically close after <interval>. If it was already opened, it will NOT re-open.
@@ -283,10 +283,10 @@ players:
 # magnet.yml
 
 `enabled: false`
-Whether or not the magnet should be enabled (Nearby items go to a chest)
+Whether or not the magnet should be enabled. (Nearby items go to a chest.)
 
 `radius: 2`
-The radius around containers that they will suck up
+The radius around containers that they will suck up.
 
 `perSweep: 10`
 How many items to check per sweep (per world). It is HIGHLY UNRECOMMENDED to use a very high value.
@@ -304,16 +304,16 @@ A blacklist of items that will NOT be picked up. Item names usually work, but be
 # worldguard.yml
 
 `enabled: false`
-Whether or not the WorldGuard integration should be enabled
+Whether or not the WorldGuard integration should be enabled.
 
 `allowRegionPermissions: true`
-If true, allow protections to use region-level permissions (i.e., reuse WG region member lists as the block-level ACL)
+If true, allow protections to use region-level permissions (e.g. reuse WG region member lists as the block-level ACL).
 
 `allowProtectionsOutsideRegions: true`
-If true, protections will be allowed in non-regioned areas
+If true, protections will be allowed in non-regioned areas.
 
 `requireBuildRights: true`
-If the player needs to have build rights in a region to be able to protect blocks using LWC
+If the player needs to have build rights in a region to be able to protect blocks using LWC.
 
 ```yml
     regions:
@@ -325,12 +325,12 @@ Regions that LWC protections SHOULD be allowed in
     blacklistedRegions:
         - 'Region1'
 ```
-Regions that LWC protections should NOT be allowed in
+Regions that LWC protections should NOT be allowed in.
 
 # towny.yml
 
 `townBorders: false`
-If true, LWC will only allow protections to be created inside of Towns via the Towny plugin
+If true, LWC will only allow protections to be created inside of Towns via the Towny plugin.
 
 `cleanup.plotClear: false`
 Should LWC remove protections when a plot is cleared?
