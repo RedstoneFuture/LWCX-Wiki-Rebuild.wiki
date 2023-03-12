@@ -38,31 +38,31 @@ How often updates are batched to the database (in seconds). If set to a higher v
 LWC regularly caches protections locally to prevent the database from being queried as often. The default is 10000 and for most servers is OK. LWC will also fill up to <precache> when the server is started automatically.
 
 `precache: -1`
-How many protections are precached on startup. If set to -1, it will use the cacheSize value instead and precache as much as possible
+How many protections are precached on startup. If set to -1, it will use the "cacheSize" value instead and precache as much as possible.
 
 `showNotices: true`
-If true, players will be sent a notice in their chat box when they open a protection they have access to, but not their own, unless <showMyNotices> is set to true
+If `true`, players will be sent a chat notice when they open a protection they have access to, but not their own, unless "showMyNotices" is set to `true`.
 
 `showMyNotices: false`
-If true, players will be sent a notice in their chat box when they open a protection they own.
+If true, players will be sent a chat notice when they open a protection they own.
 
 `opIsLWCAdmin: true`
-If true, ops will be considered LWC admins (e.g with a Permissions plugin, considered to have lwc.admin) and thus will have very destructive LWC commands.
+If true, operators will be considered LWC admins (e.g with a Permissions plugin, considered to have `lwc.admin`) and thus will have very destructive LWC commands.
 
 `disableHistory: true`
-If true, LWC will not log history about protections. If you are using LWC-Economy and this is disabled, you will NOT receive refunds for purchased protections
+If true, LWC will not log history about protections. If you are using LWC-Economy and this is disabled, you will NOT receive refunds for purchased protections.
 
 `factionCheck: false`
-If true, the Faction support will be enabled
+If true, the Faction support will be enabled.
 
 `groupPrefix: group.`
-The permission node prefix that is used to match player groups when no supported permission plugin is found, e.g group.vip matches the player's group as vip
+The permission node prefix that is used to match player groups when no supported permission plugin is found, e.g `group.vip` matches the player's group as VIP.
 
 `updateNotifier: true`
-If you will be notified of LWC updates
+If you will be notified of LWC updates.
 
 `bindMessageCacheSize: 1000`
-Debug option for the message cache
+Debug option for the message cache.
 
 ## optional
 
