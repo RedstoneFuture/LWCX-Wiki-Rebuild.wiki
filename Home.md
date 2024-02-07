@@ -6,19 +6,19 @@ LWCX supports **CraftBukkit, Spigot, and PaperMC servers** and works basically f
 
 ![plugin logo](https://www.spigotmc.org/data/resource_icons/69/69551.jpg?1612438539)
 
-**Contributors:** Hidendra, pop4959, Me_Goes_Rawr | [LWC Github - Contributors](https://github.com/Hidendra/LWC/graphs/contributors) | [LWCX Github - Contributors](https://github.com/pop4959/LWCX/graphs/contributors)
+**Contributors:** Hidendra, pop4959, Me_Goes_Rawr | [LWC GitHub - Contributors](https://github.com/Hidendra/LWC/graphs/contributors) | [LWCX Github - Contributors](https://github.com/pop4959/LWCX/graphs/contributors)
 
 **Add-ons:**
-- [LWCX Economy](https://www.spigotmc.org/resources/lwcx-economy-plugin.45704)
-- [LWCKeys](https://www.spigotmc.org/resources/lwckeys.46378)
-- [LWC Trust](https://www.spigotmc.org/resources/lwc-trust.75580)
+- [LWCX Economy](https://www.spigotmc.org/resources/45704)
+- [LWCKeys](https://www.spigotmc.org/resources/46378)
+- [LWC Trust](https://www.spigotmc.org/resources/75580)
 
 ***
 
 
 # Important Links
 
-- **[`Spigot project page`](https://www.spigotmc.org/resources/lwc-extended.69551)** (with infos and the plugin downloads)
+- **[`Spigot project page`](https://www.spigotmc.org/resources/69551)** (with infos and the plugin downloads)
 
 - **[`Project Discord`](https://discord.gg/PHpuzZS)** (for news and support)
 
